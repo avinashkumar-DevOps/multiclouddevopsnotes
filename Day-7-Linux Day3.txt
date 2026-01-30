@@ -1,0 +1,267 @@
+📊 Batch-42 Live Session Summary - December 30, 2025
+🎯 Main Topics Covered
+1. Google Cloud Platform (GCP) Basics
+VM Creation Methods:
+UI-based creation with custom configurations
+CLI-based creation using Cloud Shell templates
+Recommended production configurations: 16-32GB RAM, 16-32 cores, 512GB-1TB storage
+Learning configuration: 2 CPU, 8GB RAM (cost-effective)
+2. Linux Monitoring Commands
+Top 5 Essential Commands:
+
+top - Real-time process monitoring
+ps -ef - View all running processes
+uptime - Check system uptime
+free -h - Memory usage (human-readable)
+df -h - Disk space usage
+Advanced Monitoring:
+
+ps -ef | grep <process> - Filter specific processes
+Process troubleshooting workflow: Identify → Discuss with team → Take heap/thread dumps → Get approval → Restart
+Kill command: kill -9 <PID> (use cautiously, always get approval first)
+3. File Permissions & Management
+Permission Structure: Owner | Group | Others (Read=4, Write=2, Execute=1)
+Common Commands:
+chmod +x filename - Add executable permission
+Never use chmod 777 in production (security risk!)
+locate or find - Search files
+du -h - Check directory size
+4. SSH Key Management & Access Control 🔑
+Key Generation: ssh-keygen (press Enter 3 times)
+Key Types: Public key (share with managers) vs Private key (never share)
+GCP Access: Add public keys in Metadata → SSH Keys section
+Connection: ssh -i /path/to/private_key username@IP
+5. Shell Scripting Introduction
+Created first shell script combining 5 monitoring commands
+File extension: .sh
+Execute with: ./filename.sh
+Definition: Multiple Linux commands in single file with proper permissions
+💼 Career Insights
+Target job roles: System Admin, Linux Admin, Server Admin, IAM/UAM Team
+Package expectations: 10-30 LPA with proper cloud + DevOps + AI skills
+Real-world scenarios discussed with experienced participants (Ahmad, Sunil, Anurag)
+🔧 Best Practices Highlighted
+Always use LTS versions of Ubuntu (24.04 LTS)
+Monitor systems regularly with top command
+Never give full 777 permissions
+Document company server configurations
+Use passwordless SSH authentication for production.
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Based on today's session, here are the interview questions that were covered:
+
+Linux Monitoring Commands:
+
+What are 5 monitoring Linux commands? (Answer: top, ps, uptime, free, df -h)
+Process Management:
+2. What is a zombie process? (Answer: A process that has been started but is not killed or finished, still in running or hang state - also called ghost process)
+3. If a Java/RCU process is creating a problem, how will you find it? (Answer: Use ps -ef | grep <process_name> command)
+4. What steps will you take if a process is consuming high CPU/memory? (Answer: First understand if process is important, take heap and thread dumps if Java application, discuss with senior/manager, raise CR change request, get approval, then restart if approved, monitor afterwards)
+
+Shell Scripting:
+5. What is a shell script? (Answer: Execute multiple Linux commands in a single file with proper permission)
+6. What is shebang and is it mandatory? (Answer: #!/bin/bash - it's a declarative statement that file is shell script. For interview perspective it's mandatory, but technically it's commented so script can work without it)
+7. How do you execute a shell script? (Answer: ./filename.sh with executable permission)
+
+Permissions:
+8. How do you give executable permission to a file? (Answer: chmod +x filename)
+9. Should you ever give 777 permission? (Answer: No, never give full permission to everyone for security reasons. Give permissions based on need only)
+10. What do read, write, execute permissions mean in numbers? (Answer: Read=4, Write=2, Execute=1, Total=7)
+
+SSH Keys:
+11. Which key should you share with your manager - public or private? (Answer: Always share public key only, never private key)
+12. How do you generate SSH keys? (Answer: ssh-keygen command, press enter 3 times)
+13. What is the use of private key? (Answer: Private key is used for passwordless login to servers)
+14. How do you connect to a server using private key? (Answer: ssh -i /path/to/private
+
+
+Key Notes - Batch-42 Session (December 30, 2025)
+1. GCP VM Creation:
+
+Two methods: UI and CLI (Cloud Shell)
+Production config: 16-32GB RAM, 16-32 cores, 512GB-1TB storage
+Learning config: 2 CPU, 8GB RAM
+2. Top 5 Linux Monitoring Commands:
+
+top - Real-time system monitoring
+ps -ef - All running processes
+uptime - System uptime
+free -h - Memory usage
+df -h - Disk space
+3. Process Management:
+
+Workflow: Identify → Discuss → Heap/Thread dumps → Approval → Restart
+Kill command: kill -9 <PID> (use with approval only)
+4. File Permissions:
+
+Structure: Owner | Group | Others (r=4, w=2, x=1)
+chmod +x for executable
+Never use chmod 777 in production
+5. SSH Key Authentication:
+
+Generate: ssh-keygen
+Public key: Share with team
+Private key: Never share
+Add public key in GCP Metadata → SSH Keys
+6. Shell Scripting Basics:
+
+Extension: .sh
+Execute: ./filename.sh
+Combines multiple commands in one file
+7. Career Targets:
+
+Roles: System Admin, Linux Admin, Server Admin, IAM/UAM
+Expected package: 10-30 LPA with cloud + DevOps skills
+
+
+Today's session was packed with hands-on experience in Google Cloud Platform and Linux system administration. Here's what I learned:
+
+☁️ Google Cloud Platform:
+
+Created and configured VMs using both UI and CLI methods
+Learned production-grade server configurations
+Mastered SSH key-based authentication for secure access
+🐧 Linux System Administration:
+
+Top 5 monitoring commands every admin should know (top, ps, uptime, free, df)
+File permissions management and security best practices
+Process troubleshooting workflow for production environments
+📝 Shell Scripting:
+
+Built my first monitoring script combining multiple commands
+Understanding automation basics for daily admin tasks
+🔑 Key Takeaway:
+Never use chmod 777 in production and always get approval before killing processes - learned this from real-world scenarios shared by experienced professionals!
+
+Career Path: Targeting roles in System Admin, Linux Admin, and Cloud Operations with this DevOps journey.
+
+Looking forward to Next Session! 💪
+
+#DevOps #GoogleCloud #Linux #CloudComputing #LearningJourney #SystemAdministration #CareerGrowth
+
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------
+
+Interview Questions & Answers - Linux & GCP
+1. What are the top 5 Linux monitoring commands you use daily?
+
+top - Shows real-time CPU, memory usage and running processes
+ps -ef - Lists all running processes with details
+uptime - Displays system uptime and load average
+free -h - Shows memory usage in human-readable format
+df -h - Displays disk space usage
+2. How do you troubleshoot a problematic process in production?
+
+First, identify the process using top or ps -ef | grep <process>
+Discuss with team and application owners
+Take heap dump and thread dump for analysis
+Get proper approval from stakeholders
+Restart the process or use kill -9 <PID> if necessary
+3. Explain Linux file permissions with an example.
+
+Permissions have 3 groups: Owner, Group, Others
+Read=4, Write=2, Execute=1
+Example: chmod 755 means Owner (7=rwx), Group (5=rx), Others (5=rx)
+Never use chmod 777 in production as it's a security risk
+4. How do you set up SSH key-based authentication in GCP?
+
+Generate keys using ssh-keygen command
+Public key goes to GCP Metadata → SSH Keys section
+Private key stays secure on your local machine
+Connect using: ssh -i /path/to/private_key username@IP
+5. What is shell scripting and why is it useful?
+
+Multiple Linux commands combined in a single file with .sh extension
+Makes repetitive tasks automated
+Execute with ./filename.sh after giving executable permission
+Useful for monitoring, backups, and daily admin tasks
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+Linux Commands Covered Today
+Monitoring Commands:
+
+top - Real-time system monitoring
+ps -ef - List all processes
+uptime - System uptime and load
+free -h - Memory usage
+df -h - Disk space usage
+Process Management:
+
+kill -9 <PID> - Force kill a process
+ps -ef | grep <process_name> - Find specific process
+File Permissions:
+
+chmod +x filename.sh - Make file executable
+chmod 755 filename - Set specific permissions
+ls -l - View file permissions
+SSH & Connectivity:
+
+ssh-keygen - Generate SSH key pair
+ssh -i /path/to/key username@IP - Connect to server
+GCP Commands:
+
+gcloud compute instances create - Create VM via CLI
+Cloud Shell commands for VM management
+Shell Scripting:
+
+./filename.sh - Execute shell script
+bash filename.sh - Alternative execution method
+
+
+
+----------------------------------------------------------------------------------------------------
+
+uname -a – Show all available kernel and system details in one line.
+​top – Live, updating view of running processes and resource usage.
+​ps -ef – Show all running processes with full details.
+​grep – Search text that matches a pattern inside files or command output.
+​uptime – Show how long the system has been running and load average.
+​wget – Download files from the web using HTTP/HTTPS/FTP.
+​wget --help – Show help and options available for the wget command.
+​free – Display RAM usage (used, free, cached, swap, etc.).
+​free -g – Show memory usage in gigabytes.
+​free -m – Show memory usage in megabytes.
+​df -m – Show filesystem disk usage in megabytes.
+​df -h – Show disk usage in human‑readable units (MB/GB).
+​du – Show disk usage of files and directories (size taken on disk).
+​ping – Send ICMP packets to test connectivity and delay to a host.
+​touch – Create an empty file or update its timestamp.
+​locate – Quickly find files by name using a prebuilt index database.
+​apt install – Install packages using the APT package manager on Debian/Ubuntu systems.
+​history – Show a numbered list of commands previously run in this shell.
+​ssh-keygen – Generate a new SSH key pair for secure logins.
+​cd – Change the current working directory.
+​ls – List files and directories in the current folder.
+​cat – Print file contents to the terminal.
+
+-----------------------------------------------------------------------------------------------------------------
+Pipe Line (|)
+
+The | symbol in command-line scripting is called a pipe, and it’s a powerful feature in Unix/Linux shells (like Bash) and other command-line environments.
+What does | do?
+
+# It takes the output of one command and passes it as input to another command.
+# This allows you to chain commands together to perform complex operations without creating temporary files.
+
+Example
+cat file.txt | grep "error"
+
+* cat file.txt outputs the contents of file.txt.
+* The pipe | sends that output to grep "error", which searches for lines containing the word "error".
+
+Why use pipes?
+
+Efficiency: Avoids writing intermediate results to disk.
+Modularity: Combine simple commands to create powerful workflows.
+Readability: Easier to understand than long, complex commands.
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------

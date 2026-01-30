@@ -1,0 +1,111 @@
+Day 6 : Multi cloud and Devops
+Day 2 of Linux
+
+
+🎓 Today's Linux Fundamentals Session
+🐧 Introduction to Linux
+What is Linux:
+o	💻 98% written in C programming language
+o	🌍 Open source with 17,322 contributors worldwide
+o	🆓 Free to use (unlike Unix which is licensed)
+o	📂 Source code on GitHub
+☁️ Cloud Platform Setup - GCP
+VM Instance:
+o	🖥️ Created "Syed-12" instance
+o	🔧 Used Cloud Shell (Google's CLI)
+o	🔐 SSH connection on Port 22
+o	🔑 Key-based authentication
+📁 Linux File System Structure
+o	/ - 🏠 Root directory (starting point)
+o	/etc - ⚙️ Configuration files
+o	/bin - ⚡ Executable programs
+o	/usr - 👥 User data
+o	/tmp - 🗑️ Temporary files
+o	/dev - 🔌 Device files
+o	/var - 📝 Log files
+o	/root - 👑 Root user home
+💻 40 Linux Commands Practiced
+📍 Navigation:
+o	pwd, cd, ls
+📄 File Operations:
+o	touch, mkdir, cp, mv, rm, cat, more
+📊 System Info:
+o	hostname, uname -a, free -h, df -h, top, htop, uptime
+👤 User Info:
+o	who, w, whoami
+✏️ Editor:
+o	vi
+❓ Help:
+o	man
+📚 Key Terms
+o	🖥️ Instance = Virtual Machine
+o	🔧 Node = VM + Software
+o	🔒 Internal IP = Private
+o	🌐 External IP = Public
+📝 Homework
+✅ Practice all 40 commands on any Linux platform!
+
+
+-----------------------------------------------------------------------------------
+
+Linux Fundamentals - Class Notes
+Date: December 29, 2025
+Introduction to Linux
+What is Linux:
+o	98% written in C programming language
+o	Open source operating system with 17,322 contributors
+o	Source code available on GitHub
+o	Free to use vs Unix (enterprise, licensed)
+Cloud Setup - Google Cloud Platform (GCP)
+VM Instance Creation:
+o	Created instance named "Syed-12"
+o	Used Cloud Shell (Google's CLI terminal)
+o	Connected via SSH (Secure Shell - Port 22)
+o	Authentication through key exchange
+Linux File System Hierarchy
+Important Directories:
+o	/ - Root directory (base of file system)
+o	/etc - Configuration and installation files
+o	/bin - Binary/executable files
+o	/usr - User information
+o	/tmp - Temporary files
+o	/dev - Device and software files
+o	/var - Log files
+o	/root - Root user's home directory
+Linux Commands Practiced (40 Total)
+Navigation Commands:
+o	pwd - Print working directory
+o	cd - Change directory
+o	ls - List files and directories
+File Management:
+o	touch - Create empty file
+o	mkdir - Create directory
+o	cp - Copy files
+o	mv - Move/rename files
+o	rm - Remove files
+o	cat - Display file content
+o	more - View file page by page
+System Information:
+o	hostname - Display system name
+o	uname -a - System information
+o	free -h - Memory usage
+o	df -h - Disk space
+o	top / htop - Process monitoring
+o	uptime - System uptime
+User Information:
+o	who - Logged in users
+o	w - User activity
+o	whoami - Current user
+Text Editor:
+o	vi - File editor
+Help Command:
+o	man - Manual pages for commands
+Key Terminology
+o	Instance = Virtual Machine
+o	Node = VM + Installed Software
+o	Internal IP = Private IP address
+o	External IP = Public IP address
+Homework Assignment
+Practice all 40 Linux commands on any Linux environment (AWS/GCP/Azure/Local VM/Docker)
+
+-------------------------------------------------------------------------------------------------

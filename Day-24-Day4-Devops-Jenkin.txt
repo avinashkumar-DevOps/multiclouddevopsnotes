@@ -1,0 +1,192 @@
+89362359786
+Day-24-Day-4:: Devops : Jenkin
+
+
+
+
+echo "# 26janJavaCI" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/avinashkumar-DevOps/26janJavaCI.git
+git push -u origin main
+
+
+
+
+sudo apt install openjdk-17-jdk -y
+
+----------------------------------------------------------------------------
+
+Based on the meeting context, here is an introduction for the session:
+
+This is a live interactive session from the Multi-Cloud with AWS + DevOps + AI Bootcamp (Batch-42), conducted from 8:00 AM to 9:30 AM IST on January 26th (Republic Day). The instructor, Vikas from CloudDevOpsHub, is leading this 55-day bootcamp program that includes AWS, DevOps, and AI training with placement support.
+
+Today's session focuses on Continuous Integration (CI) using Git, GitHub, and Jenkins. The class begins with students being encouraged to turn on their cameras for better engagement. The instructor guides students through:
+
+Creating Java programs using Visual Studio Code and AI Copilot
+Understanding Git commands and pushing code to GitHub repositories
+Setting up virtual machines on Google Cloud Platform (GCP)
+Installing and configuring Jenkins on Ubuntu
+Creating Jenkins freestyle jobs
+Integrating GitHub repositories with Jenkins
+Setting up automated build triggers using cron expressions
+Demonstrating continuous integration where code changes automatically trigger builds
+The session is highly interactive with students like Pooja, Bhavana, Krishna, Khalid, and others actively participating in answering questions and performing hands-on exercises. The instructor emphasizes practical learning and ensures students complete the setup on their own machines.
+
+-----------------------------------------------------------------------
+
+Summary of Today's Session:
+
+Today's session focused on understanding Git, GitHub, and Continuous Integration (CI) using Jenkins. The class began with a discussion about Republic Day (26th January) and its significance for India's Constitution.
+
+Key Topics Covered:
+
+Developer Workflow: Students acted as developers, creating a workspace and writing Java code using Visual Studio Code with AI Copilot assistance (Ctrl+Shift+I).
+
+Java Compilation: Learned how to compile Java programs using "javac filename.java" command, which creates .class files (machine language), and run them using "java filename" command.
+
+Git Commands:
+
+git init (initialize empty repository)
+git add * (add files to staging area for tracking)
+git commit -m "message" (create commit ID)
+git branch -M main (switch to main branch)
+git remote add origin (add GitHub repository address)
+git push -u origin main (push code to GitHub)
+Jenkins Setup:
+
+Created VM on Google Cloud Platform (GCP)
+Installed Java and Jenkins on Ubuntu
+Accessed Jenkins on port 8080
+Retrieved initial admin password from Jenkins secret location
+Jenkins Configuration:
+
+Created freestyle project (Job 1)
+Connected GitHub repository to Jenkins
+Installed JDK 17 for compilation
+Added build step to execute shell commands (javac HelloWorld.java)
+Configured SCM polling trigger (* * * * *) to check for code changes every minute
+Continuous Integration Achievement: Successfully automated the build process where code changes in GitHub automatically trigger Jenkins builds without manual intervention.
+
+Key Keywords: Git, GitHub, Jenkins, CI (Continuous Integration), Java compilation, JDK, freestyle project, SCM polling, automation, build triggers, repository, VM setup, GCP
+
+
+------------------------------------------
+
+Based on the context, here's a LinkedIn post about the session:
+
+🚀 Day of Hands-On Learning: Git, GitHub & Jenkins CI/CD! 🚀
+
+Today's session in our Multi-Cloud + DevOps + AI Bootcamp was incredibly practical! Here's what we accomplished:
+
+✅ Created Java programs using AI Copilot (Ctrl+Shift+I)
+✅ Compiled and executed Java code from command line
+✅ Pushed code to GitHub using Git commands (init, add, commit, push)
+✅ Set up Jenkins on Google Cloud Platform (GCP)
+✅ Configured our first Jenkins freestyle job
+✅ Integrated GitHub with Jenkins for automation
+✅ Implemented Continuous Integration (CI) using SCM polling triggers
+
+Key Takeaway: We successfully automated the build process! Now whenever developers push code changes to GitHub, Jenkins automatically fetches and builds the code every minute - that's the power of CI/CD! 🔄
+
+The hands-on approach really helped understand how DevOps automation works in real-world scenarios. From manual compilation to fully automated builds - what a journey in one session!
+
+Special mention: Celebrated Republic Day by creating a Java program about 26th January facts! 🇮🇳
+
+#DevOps #Jenkins #CICD #GitHub #Git #CloudComputing #GCP #LearningJourney #Automation #TechSkills
+
+
+
+--------------------------------------------------------
+
+Based on today's session on CI/CD with Jenkins and Git, here are some scenario-based interview questions that were discussed:
+
+1. Jenkins Initial Password Recovery:
+Question: How do you unlock Jenkins for the first time? Where is the initial admin password located?
+Answer: The initial admin password is located in a file at a specific path. You need to use the 'cat' command to read the file from the Jenkins secret location to get the password.
+
+2. Troubleshooting Failed Jenkins Jobs:
+Question: If a Jenkins job fails, how do you troubleshoot it?
+Answer: Check the console output/error logs. Click on the failed build number and view the logs to identify the issue. In today's class, the error was related to incorrect branch name - the code was in 'main' branch but Jenkins was configured to look in 'master' branch.
+
+3. Git Commands Scenario:
+Question: Explain what happens when you run 'git add *' command?
+Answer: It tracks all files and moves them from the local workspace to the staging area. Git starts tracking these files, which is indicated by files turning green color.
+
+4. Continuous Integration Setup:
+Question: How do you set up automatic builds in Jenkins when code is pushed to GitHub?
+Answer: Configure build triggers in Jenkins job settings. Use cron syntax like "* * * * *" (5 stars) to check every minute for changes. When developers commit code to GitHub, Jenkins will automatically fetch and build the code through SCM (Source Code Management) polling.
+
+5. Java Compilation Error in Jenkins:
+Question: Jenkins job fails with "javac not found" error. What is the issue and solution?
+Answer: JDK is not installed on the Jenkins server. You need to install JDK (like JDK 17) on the Ubuntu machine where Jenkins is running using command like 'sudo apt install openjdk-17-jdk'.
+
+These scenarios cover Git integration, Jenkins configuration, troubleshooting, and CI/CD automation concepts discussed in today's class.
+
+
+----------------------------
+
+
+The session covered fundamental Git and GitHub concepts with hands-on practical demonstrations:
+
+Main Topics Covered:
+
+GitHub Repository Creation:
+
+Created public repositories on GitHub
+Learned about repository visibility (public vs private)
+Added collaborators to private repositories
+Basic Git Commands:
+
+git init - Initialize empty Git repository
+git add - Track files and move to staging area
+git status - Check file tracking status
+git commit - Save changes with commit ID
+git push - Push code to remote repository
+git branch - Change/create branches
+Branching and Pull Requests (PR):
+
+Created feature branches (separate from main/master branch)
+Made code changes in feature branches
+Raised Pull Requests for…
+[09:30, 26/1/2026] Priyanka: Today's Session Summary
+What We Covered Today (26th January - Republic Day):
+1. Git and GitHub Basics:
+
+Created a Java program to print Republic Day fun facts using AI Copilot (Ctrl+Shift+I)
+Learned Git commands: git init, git add *, git commit -m "message", git branch -M main, git remote add origin, git push -u origin main
+Pushed code from local machine to centralized GitHub repository
+2. Java Code Compilation:
+
+Compiled Java code using: javac filename.java
+Executed using: java filename (without .class extension)
+Understood difference between JRE (Java Runtime Environment) and JDK (Java Development Kit)
+3. Jenkins Setup and CI Implementation:
+
+Created a VM on Google Cloud Platform (GCP) with Ubuntu 24.04 LTS
+Installed Java and Jenkins on the VM
+Accessed Jenkins at VM_IP:8080
+Retrieved initial admin password from: /var/lib/jenkins/secrets/initialAdminPassword
+4. Jenkins Job Configuration:
+
+Created first Freestyle project in Jenkins
+Connected Jenkins with GitHub repository
+Changed branch from master to main (common troubleshooting)
+Added build step: Execute Shell with command "javac HelloWorld.java"
+Installed JDK 17 to resolve compilation errors
+5. Continuous Integration (CI) Automation:
+
+Set up build triggers using cron syntax: * * * * * (runs every minute)
+Automated the process: Developer pushes code → GitHub stores it → Jenkins automatically fetches and builds → Code compiled
+Build executed by SCM (Source Code Management) automatically instead of manual admin trigger
+Key Interview Questions and Answers:
+Q1: What is CI (Continuous Integration)?
+A: CI is the process where code is automatically built and tested whenever a developer pushes changes to the centralized repository. It ensures early detection of errors and sends feedback to developers automatically.
+
+Q2: What is the difference between JRE and JDK?
+A: JRE (Java Runtime Environment) is used only to run already compiled Java programs. JDK (Java Development Kit)
+
+
+

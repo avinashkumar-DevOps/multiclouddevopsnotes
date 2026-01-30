@@ -1,0 +1,187 @@
+Day-11 AWS Day2
+Practical
+
+15.207.109.251
+
+
+AzthMYc0zQ!zyXyaZNka!n;sy!5wzDl*
+
+.pem vs ppk
+
+.pem use for open ssh RDP
+.ppk use with putty
+
+13.233.251.113
+
+13.233.251.113
+
+High availability
+Load balancer
+
+
+---------------------------------------
+
+Day 2 of AWS)
+Key Activities:
+1. Windows Server Creation
+
+Created Windows Server 2025 Data Center Edition EC2 instance
+Connected via RDP (Remote Desktop Protocol)
+Used key pair encryption to decrypt administrator password
+Successfully logged into Windows server
+2. Linux Server & Web Server Setup
+
+Created Amazon Linux 2023 EC2 instance
+Connected using SSH via MobaXterm with PPK key
+Installed and configured NGINX web server
+Customized index.html file with personalized content
+Used ChatGPT to generate HTML code for Cloud DevOps website
+3. Load Balancer Implementation
+
+Created Classic Elastic Load Balancer (ELB)
+Set up second web server (Apache HTTPD)
+Configured load balancer to distribute traffic between two web servers
+Successfully demonstrated traffic distribution across multiple servers
+Key Technical Notes:
+Key Types: PEM key for Windows/OpenSSH, PPK key for Linux/PuTTY
+Package Managers: YUM for Amazon Linux/RHEL/CentOS, APT for Ubuntu
+Default Usernames: ec2-user for Amazon Linux, ubuntu for Ubuntu
+Web Server Paths: /usr/share/nginx/html/ for NGINX
+Load Balancing: Prevents server overload by distributing requests across multiple instances
+Assignment:
+Create 3 EC2 instances (Linux, Ubuntu, CentOS) and execute 10 different commands including APT and YUM package managers.
+
+
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+Day 2 Session
+1. What is EC2 and what operating systems did you work with?
+EC2 (Elastic Compute Cloud) is AWS's virtual server service. I worked with Windows Server 2025 Data Center Edition and Amazon Linux 2023.
+
+2. How do you connect to Windows and Linux EC2 instances?
+
+Windows: Use RDP (Remote Desktop Protocol) with decrypted administrator password from key pair
+Linux: Use SSH via tools like MobaXterm with PPK or PEM keys
+3. What's the difference between PEM and PPK keys?
+
+PEM: Used for Windows/OpenSSH connections
+PPK: Used for Linux/PuTTY connections
+4. What are the main package managers in Linux?
+
+YUM: For Amazon Linux, RHEL, and CentOS
+APT: For Ubuntu and Debian-based systems
+5. What web servers did you configure?
+NGINX and Apache HTTPD. NGINX files are stored in /usr/share/nginx/html/
+
+6. What is a Load Balancer and why use it?
+A Load Balancer distributes incoming traffic across multiple servers to prevent overload and ensure high availability. I used Classic Elastic Load Balancer (ELB).
+
+7. What are default usernames for different Linux distributions?
+
+Amazon Linux: ec2-user
+Ubuntu: ubuntu
+8. How did you customize the web server?
+Modified the index.html file with custom HTML code for a Cloud DevOps website.
+
+------------------------------------------------------
+
+Windows Server EC2 Instance Creation
+
+Created Windows Server 2025 Data Center Edition
+Connected via RDP using public IP
+Retrieved administrator credentials by decrypting password with private key (.pem)
+Linux EC2 Instance & Web Server Setup
+
+Created Amazon Linux 2023 instance
+Connected using MobaXterm with PPK key and EC2-user
+Installed and configured NGINX web server
+Customized homepage (index.html) using ChatGPT-generated HTML code
+Load Balancer Implementation
+
+Created Classic Elastic Load Balancer (ELB)
+Performed horizontal scaling by adding second web server (Apache HTTPD)
+Configured load distribution across multiple instances
+Demonstrated traffic distribution between NGINX and Apache servers
+Key Commands:
+
+sudo -i (become root), yum update, yum install nginx/httpd
+systemctl status/start nginx/httpd
+File location: /usr/share/nginx/html/index.html
+Interview Questions & Answers
+Q1: What is the difference between PEM and PPK keys?
+A: PEM keys are used for open SSH connections (Windows RDP), while PPK keys are specifically for PuTTY SSH connections (Linux servers).
+
+Q2: How do you connect to a Windows EC2 instance?
+A: Use RDP client with public IP, decrypt password using private key (.pem), and login with administrator credentials.
+
+Q3: What is the default username for Amazon Linux instances?
+A: ec2-user (Ubuntu uses "ubuntu", CentOS uses "centos")
+
+Q4: What is index.html?
+A: It's the homepage/main page of a web server.
+
+Q5: Why use a load balancer?
+A: To distribute traffic across multiple servers, prevent server overload, and ensure high availability through horizontal scaling.
+
+Q6: What package managers are used for different Linux distributions?
+A: YUM for Red Hat/CentOS/Amazon Linux; APT for Ubuntu/Debian.
+
+Q7: Can you connect to EC2 without a public IP?
+A: No, public IP is required for internet-based connections from remote locations.
+
+
+
+
+
+-------------------------------------
+
+LinkedIn Posts
+Post 1: Windows Server on AWS
+
+🚀 Day 2 of my AWS journey! Successfully deployed Windows Server 2025 Data Center Edition on EC2.
+
+Key learnings:
+
+Set up EC2 instance with Windows Server
+Connected via RDP using encrypted key pair
+Decrypted administrator password for secure access
+The power of cloud computing makes server deployment incredibly fast compared to traditional methods!
+
+#AWS #CloudComputing #WindowsServer #EC2 #DevOps #CloudJourney
+
+Post 2: Linux Web Server Setup
+
+💻 Hands-on with Linux today! Created an Amazon Linux 2023 instance and configured NGINX web server.
+
+What I accomplished:
+
+SSH connection using MobaXterm
+Installed and configured NGINX
+Customized web content with HTML
+Learned the difference between YUM and APT package managers
+From server creation to serving web pages in minutes - that's the cloud advantage!
+
+#Linux #NGINX #WebServer #AWS #DevOps #CloudLearning
+
+Post 3: Load Balancing in AWS
+
+⚖️ Implemented my first Elastic Load Balancer today!
+
+Set up Classic ELB to distribute traffic between two web servers (NGINX and Apache). This ensures:
+✅ No single server gets overloaded
+✅ High availability for applications
+✅ Better user experience
+
+Understanding load balancing is crucial for building scalable cloud applications!
+
+#AWS #LoadBalancer #ELB #CloudArchitecture #Scalability #DevOps
+
+
+AWS Backup VS Snapshot
+
+-- AWS Backup is used backup of everything like EC2, DB, APP
+-- Snapshot is for volume only
+
+--------------------------------------
+

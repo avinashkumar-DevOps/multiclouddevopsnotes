@@ -1,0 +1,178 @@
+Day15- Day-5 AWS RDS  01-13-2026
+
+
+
+
+
+Master username
+postgres
+
+database-1.cj02si4wg7qy.us-east-2.rds.amazonaws.com
+mFJHJMUqqyMf1XFJ7Pqt
+
+
+
+Master username
+admin
+
+YSMh6J5xUVPrchHhRVdX
+
+database-2.craei8e24xoi.ap-south-1.rds.amazonaws.com
+
+
+
+
+Master username
+admin
+Master password
+
+YSMh6J5xUVPrchHhRVdX
+Endpoint
+database-2.craei8e24xoi.ap-south-1.rds.amazonaws.com
+
+
+
+sudo apt update
+
+sudo apt upgrade
+
+sudo apt install mysql-client
+
+mysql --version
+
+
+mysql -h database-2.craei8e24xoi.ap-south-1.rds.amazonaws.com  -u admin -pYSMh6J5xUVPrchHhRVdX
+
+
+
+
+
+
+--------------------------------------------------------------------------------------------------------------
+
+AWS RDS Interview Q&A
+1. What is AWS RDS?
+AWS RDS (Relational Database Service) is a managed Platform as a Service (PaaS) that simplifies database setup, patching, backups, and scaling without needing a dedicated DBA team.
+
+2. What's the difference between SQL and NoSQL databases?
+SQL databases (like MySQL, PostgreSQL) store structured data in tables with fixed schemas. NoSQL databases (like MongoDB, Cassandra) handle semi-structured data with flexible schemas.
+
+3. Why use MySQL over other databases?
+MySQL is free, open-source, widely supported, and the most popular choice for relational data.
+
+4. When should you use MongoDB?
+Use MongoDB for semi-structured data, when you need flexible schemas, or when your database structure may change frequently.
+
+5. What is Multi-AZ deployment in RDS?
+Multi-AZ uses 2-3 database instances across different availability zones for redundancy, high availability, and separating read/write operations.
+
+6. What is a jump host/bastion server?
+A public EC2 instance that provides secure access to private databases. It acts as an intermediary for connecting to RDS instances in private subnets.
+
+7. What are the two authentication methods for RDS?
+Password authentication and IAM authentication.
+
+8. What are the main benefits of using RDS?
+One-click setup, automated patching, automated backups, built-in high availability, and easy scaling.
+
+
+
+database fundamentals and AWS RDS, focusing on three key database technologies:
+
+MongoDB - A flexible NoSQL database using JSON/BSON format, ideal for semi-structured data with schema flexibility.
+
+MySQL - A popular open-source relational database perfect for OLTP applications like banking systems, using structured SQL operations.
+
+Cassandra - A distributed NoSQL database designed for IoT and time-series data, offering high availability and low latency.
+
+AWS RDS - A managed PaaS solution that automates database operations including patching, backups, scaling, and high availability.
+
+Interview Questions
+1. What is the difference between relational and non-relational databases?
+
+When would you choose one over the other?
+2. Explain MongoDB's data storage format and its advantages.
+
+How does schema flexibility benefit application development?
+3. What are OLTP applications and why is MySQL suitable for them?
+
+Provide examples of OLTP use cases.
+4. Describe Cassandra's architecture and its ideal use cases.
+
+How does it handle high throughput for IoT devices?
+5. What are the key benefits of using AWS RDS over installing databases on EC2?
+
+Explain the automated features RDS provides.
+6. What is a time series database and when would you use it?
+
+Give examples of time series data
+
+
+-----------------------------------------------------------------------------------------------
+
+
+
+he session focused on AWS RDS (Relational Database Service) and practical database connectivity. Here are the key topics covered:
+
+Database Types and Tools:
+
+Discussed various database management tools like PGAdmin, SQL Developer, and Workbench
+Covered PostgreSQL database - a 35-year-old, advanced open-source relational database (current version 18.1)
+Compared PostgreSQL with MySQL, noting MySQL is more popular in companies
+AWS RDS Setup:
+
+Explained RDS service for creating relational databases only (not NoSQL)
+Created PostgreSQL and MySQL databases through AWS console
+Discussed database configurations: Free tier vs Production tier
+Explained Multi-AZ deployment options:
+Single instance - if it goes down, everything stops
+Two instances - one primary for read/write, one standby for disaster recovery
+Three instances - separate read and write endpoints for better performance and durability
+Jump Host/Bastion Server Architecture:
+
+Created EC2 instance (Ubuntu) as a Jump Host/Bastion Server/Proxy Server
+Explained the architecture: External users connect to public EC2 machine, which then connects to private RDS database
+This setup is used because RDS databases are kept private for security
+Practical Implementation:
+
+Connected EC2 instance with RDS MySQL database automatically through AWS
+Installed MySQL client on EC2 using commands (apt update, apt upgrade, MySQL client installation)
+Connected to MySQL database using command: mysql -h
+Demonstrated basic SQL operations: show databases, create database, create table, show tables, drop table
+Questions and Answers from Session:
+
+Q: What is retention period?
+A: Will be explained in next configuration session
+
+Q: In production, do we select 2 zones or 3 zones?
+A: Real-time production uses 3 instances for better redundancy, performance, and uptime
+
+Q: If primary database goes down, what happens?
+A: Automated failover mechanism creates new database or syncs data. Standby becomes primary, and new stan
+
+https://www.tutorialspoint.com/mysql/index.htm
+
+
+--------------------------------------------
+
+Completed AWS RDS Training!
+
+Excited to share that I've completed a comprehensive hands-on session on AWS RDS (Relational Database Service). Here's what I learned:
+
+✅ Deep dive into popular databases - MySQL, PostgreSQL, MongoDB, and Cassandra
+✅ Understanding SQL vs NoSQL and when to use each
+✅ Hands-on lab: Built a complete MySQL RDS architecture with EC2 jump host
+✅ Implemented secure database connectivity using bastion servers
+✅ Explored Multi-AZ deployments for high availability
+
+Key Takeaway: AWS RDS eliminates the complexity of database management with automated patching, backups, and scaling - making it a game-changer for modern cloud architectures.
+
+The practical experience of setting up private subnets, configuring security groups, and establishing secure connections was invaluable!
+
+#AWS #CloudComputing #RDS #Database #MySQL #CloudArchitecture #LearningJourney #TechSkills
+
+
+
+
+-------------------------------------------------------------------------------
+

@@ -1,0 +1,196 @@
+89362359786
+Day-26-Day-6:: Devops : Jenkin with Pipeline
+
+-------------------------------------------------
+https://www.jenkins.io/download/
+
+
+
+-------------------------------------------------
+
+pipeline {
+    agent any
+
+    stages {
+        stage('Clone Code') {
+            steps {
+                git branch: 'main',
+                    url: 'https://github.com/avinashkumar-DevOps/linuxrepo'
+            }
+        }
+
+        stage('Compile Java Code') {
+            steps {
+                sh 'javac Welcome.java'
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                sh 'java Welcome'
+            }
+        }
+    }
+}
+----------------------------------------------------------------
+
+
+Session Summary: Jenkins Pipeline (January 28, 2026)
+Main Topics Covered:
+
+1. Jenkins Pipeline Introduction
+
+Discussed Jenkins pipeline as a way to implement CI/CD using Groovy code instead of manual configuration
+Explained pipeline structure: pipeline, agent, stages, and steps
+Demonstrated how to use Jenkins Pipeline Syntax Generator to create code snippets
+2. Pipeline Code Structure
+
+Agent: Defines where the job runs (any/master/slave)
+Stages: Define the workflow phases (e.g., Clone, Compile, Deploy)
+Steps: Contain actual commands to execute within each stage
+Showed how to write shell scripts within pipeline using sh command (Linux) or bat command (Windows)
+3. Practical Implementation
+
+Created a pipeline to clone code from Git, compile Java code, and run the application
+Used syntax generator for Git checkout and shell commands
+Demonstrated pipeline visualization with Stage View plugin
+Showed how to troubleshoot failed stages using individual stage logs
+4. Jenkins Installation & Configuration
+
+Installed Jenkins on Windows local machine (97.8MB MSI file)
+Required Java 17, 21, or 25
+Configured Jenkins to run on port 8080
+Installed Pipeline Stage View plugin for better visualization
+5. Additional Topics
+
+Role-based authentication strategy plugin for access control
+Multi-branch pipelines for handling multiple Git branches
+Difference between scripted (UI-based) and declarative (Git-based) pipelines
+Jenkins project organization using folders and views
+Key Takeaways:
+
+Pipeline automation reduces manual errors
+Syntax generator simplifies code creation
+Local Jenkins setup enables practice without cloud resources
+
+--------------------------------------------
+
+Key Questions & Answers from Today's Session:
+Q1: What is Jenkins Pipeline?
+A: Jenkins pipeline is a simple approach to implement CI/CD with code written in Groovy language, instead of manual configuration through UI.
+
+Q2: What are the main components of pipeline structure?
+A:
+
+Pipeline: The overall container
+Agent: Defines where the job runs (any/master/slave)
+Stages: Define workflow phases (Clone, Compile, Deploy, etc.)
+Steps: Contain actual commands executed within each stage
+Q3: What are the two types of Jenkins pipelines?
+A:
+
+Scripted Pipeline: Code is written directly in Jenkins UI
+Declarative Pipeline: Pipeline code comes from Git repository via Jenkinsfile
+Q4: How to generate pipeline code without knowing Groovy syntax?
+A: Use Jenkins Pipeline Syntax Generator - select the action (Git, Shell, etc.), fill in details, and click "Generate Pipeline Syntax" to get the code.
+
+Q5: What's the difference between 'sh' and 'bat' in pipeline steps?
+A: 'sh' is for Linux/Unix shell commands, while 'bat' is for Windows batch script commands.
+
+Q6: Which plugin provides better pipeline visualization?
+A: Pipeline Stage View plugin - shows stages horizontally with individual stage logs accessible by clicking on each stage.
+
+Q7: How to implement role-based access control in Jenkins?
+A: Install "Role-based authentication strategy" plugin, then configure it under Manage Jenkins → Security → Authorization to create different user groups with specific permissions.
+
+Q8: What Java versions are required for Jenkins?
+A: Java 17, 21, or 25 are required for Jenkins installation.
+-----------------------
+
+Scenario-Based Questions & Answers from Today's Session:
+Q1: Your pipeline fails at the Compile stage. How do you troubleshoot it?
+A: Click on the failed stage in the Stage View to see specific logs for that stage. Check the error message in the console output to identify if it's a compilation error, missing dependencies, or incorrect commands.
+
+Q2: You need to run the same pipeline on multiple Git branches. What should you use?
+A: Use Multi-branch Pipeline. It automatically creates separate pipeline jobs for each branch in your repository and runs them independently.
+
+Q3: Your team wants to automate: Git clone → Maven build → Deploy to server. How do you structure this pipeline?
+A: Create 3 stages:
+
+Stage 1 (Clone): Use Git checkout step to clone repository
+Stage 2 (Build): Use sh/bat step to run Maven commands (mvn clean install)
+Stage 3 (Deploy): Use sh/bat step to copy artifacts and deploy to server
+Q4: You don't know the exact syntax for Git checkout in pipeline. What do you do?
+A: Use Pipeline Syntax Generator → Select "checkout: Check out from version control" → Fill in Git URL and credentials → Click "Generate Pipeline Script" → Copy the generated code into your pipeline.
+
+Q5: Different team members need different Jenkins access levels. How do you implement this?
+A: Install Role-based authentication strategy plugin → Create roles (Admin, Developer, Viewer) → Assign specific permissions to each role → Add users to appropriate roles.
+
+Q6: Your Windows machine pipeline uses 'sh' command and fails. What's wrong?
+A: Windows requires 'bat' command instead of 'sh'. Change all 'sh' steps to 'bat' for Windows batch commands.
+
+----------------------------------
+
+LinkedIn Post: Jenkins Pipeline Learning Session
+🚀 Just completed an intensive Jenkins Pipeline session!
+
+Key highlights from today's learning:
+
+✅ Mastered Jenkins Pipeline fundamentals - moving from manual UI configuration to code-based CI/CD automation using Groovy
+
+✅ Built end-to-end pipelines covering Git clone, compilation, and deployment stages
+
+✅ Explored Pipeline Syntax Generator - a game-changer for creating pipeline code without deep Groovy knowledge
+
+✅ Set up local Jenkins environment with Pipeline Stage View for better visualization and debugging
+
+✅ Learned the difference between Scripted vs Declarative pipelines and when to use Multi-branch pipelines
+
+Key Takeaway: Pipeline automation significantly reduces manual errors and makes CI/CD workflows more maintainable and scalable.
+
+Excited to implement these concepts in real-world projects! 💡
+
+#Jenkins #CICD #DevOps #Automation #ContinuousIntegration #LearningJourney #PipelineAsCode
+
+
+
+---------------------------
+
+Practical Exercises from Today's Session:
+Exercise 1: Create Your First Declarative Pipeline
+
+Install Jenkins locally with Java 17/21/25
+Create a new Pipeline job
+Write a basic pipeline with 3 stages: Clone, Build, and Deploy
+Use Pipeline Syntax Generator to create Git checkout code
+Exercise 2: Build a Maven Project Pipeline
+
+Clone a Java project from Git repository
+Add a stage to compile using Maven (mvn clean install)
+View the build artifacts in Jenkins workspace
+Check console output for successful compilation
+Exercise 3: Multi-Stage Pipeline with Visualization
+
+Install Pipeline Stage View plugin
+Create a pipeline with multiple stages (Clone → Compile → Test → Deploy)
+Run the pipeline and observe the horizontal stage view
+Click on individual stages to view specific logs
+Exercise 4: Implement Role-Based Access Control
+
+Install Role-based authentication strategy plugin
+Create different roles: Admin, Developer, Viewer
+Assign specific permissions to each role
+Add test users and verify access levels
+Exercise 5: Windows vs Linux Pipeline
+
+Create a pipeline using 'sh' commands for Linux
+Modify the same pipeline using 'bat' commands for Windows
+Test both versions on respective systems
+Exercise 6: Multi-Branch Pipeline Setup
+
+Create a Multi-branch Pipeline job
+Connect to a Git repository with multiple branches
+Observe automatic pipeline creation for each branch
+Compare execution across different branches
+
+

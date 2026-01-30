@@ -1,0 +1,268 @@
+89362359786
+Day-25-Day-5:: Devops : Jenkin
+
+
+--> Java 
+High-level, object oriented Programming language. 
+
+#Springboot was created to overcome the problems faced in servlets
+--SpringBoot is extension of Spring framework
+
+Spring Boot = Spring Framework + Auto-configuration + Embedded server
+spring vs SpringBoot
+
+
+-->Maven
+
+Unit Test
+input  validate with output
+web application
+
+Jemeter -- Performance testing.
+
+
+
+-----------------------------
+Today's Session Summary
+Key Topics Covered:
+1. Jenkins & Maven Integration
+
+Set up Jenkins machine on Google Cloud (E2 Standard 2, 8GB RAM, 25GB storage, Ubuntu 24.04 LTS)
+Installed Java 17 JDK and Jenkins
+Integrated Maven build automation tool with Jenkins
+2. Java & Spring Boot Fundamentals
+
+Java: High-level, object-oriented, class-based, platform-independent programming language that runs on JVM
+Spring Boot: Java framework with embedded web servers (like Tomcat), auto-configuration, and minimal code requirements for web applications
+Maven: Build automation and dependency management tool using pom.xml (Project Object Model) file
+3. CI Pipeline Implementation
+
+Created Jenkins freestyle project "Project1CI"
+Connected GitHub repository containing Pet Clinic Java Spring Boot application
+Configured build step with mvn package command
+Successfully built JAR file artifact in target folder
+4. Platform Independence Demonstration
+
+Downloaded JAR file from Jenkins workspace
+Tested application on both Windows and Linux environments
+Ran application using: java -jar [filename].jar -Dserver.port=8083
+Proved Java's platform independence by running same artifact across different operating systems
+5. Key Learnings
+
+Unit testing validates expected inputs/outputs
+Build artifacts (JAR/WAR files) contain all dependencies
+Manual deployment process: CI automation + manual execution
+Target folder contains compiled build artifacts
+Assignments Given: Fork/clone repos, push code to GitHub, execute Java code via VS Code, pull and compile Java code from Git
+
+
+-----------------------------
+
+Q&A from Today's Session
+Q: What is Jenkins and why do we use it?
+Jenkins is an automation server used for Continuous Integration. It automates building, testing, and deploying applications.
+
+Q: What is the difference between JAR and WAR files?
+JAR (Java Archive) is for standalone applications, while WAR (Web Archive) is for web applications deployed on external servers.
+
+Q: Why did we use Maven?
+Maven automates the build process and manages dependencies through the pom.xml file, eliminating manual library management.
+
+Q: What does 'mvn package' do?
+It compiles the code, runs unit tests, and packages the application into a JAR/WAR file in the target folder.
+
+Q: How does Java achieve platform independence?
+Java code compiles to bytecode that runs on JVM (Java Virtual Machine), which is available for different operating systems. Same JAR file works on Windows, Linux, and Mac.
+
+Q: What is Spring Boot's main advantage?
+Spring Boot has embedded servers (like Tomcat), auto-configuration, and requires minimal code setup compared to traditional Java frameworks.
+
+Q: What is the purpose of unit testing in CI?
+Unit testing validates that code functions correctly with expected inputs/outputs before creating the build artifact.
+
+Q: How do we run a JAR file?
+Use command: java -jar filename.jar (optionally add -Dserver.port=8083 to specify port)
+
+
+-------------------------
+
+Practical Session Summary
+1. Set up Jenkins Server on Google Cloud
+
+Created VM instance (E2 Standard 2, 8GB RAM, 25GB storage)
+Installed Ubuntu 24.04 LTS
+Installed Java 17 JDK and Jenkins
+2. Configured Jenkins
+
+Accessed Jenkins web interface
+Completed initial setup and installed suggested plugins
+Installed Maven Integration plugin
+3. Integrated Maven with Jenkins
+
+Configured Maven in Jenkins Global Tool Configuration
+Set up Maven to work with Jenkins builds
+4. Created CI Pipeline (Project1CI)
+
+Created freestyle Jenkins project
+Connected to GitHub repository (Pet Clinic Spring Boot app)
+Configured Source Code Management with Git URL
+Added build step: mvn package
+5. Executed Build
+
+Triggered Jenkins build
+Maven compiled code and ran unit tests
+Generated JAR file in target folder
+Build completed successfully
+6. Tested Platform Independence
+
+Downloaded JAR file from Jenkins workspace
+Ran application on Linux: java -jar petclinic.jar -Dserver.port=8083
+Downloaded same JAR to Windows machine
+Ran successfully on Windows with same command
+Verified application worked on both platforms
+7. Verified Output
+
+Accessed Pet Clinic application in browser
+Confirmed application running on specified port
+Demonstrated successful CI pipeline and deployment
+
+------------------------------
+
+LinkedIn Post
+🚀 Hands-On with CI/CD: Jenkins, Maven & Spring Boot
+
+Today I completed an intensive practical session on Continuous Integration, and here's what I accomplished:
+
+✅ Set up Jenkins on Google Cloud Platform
+✅ Integrated Maven for automated builds
+✅ Created my first CI pipeline for a Java Spring Boot application
+✅ Successfully built and deployed a Pet Clinic app
+✅ Demonstrated Java's platform independence by running the same JAR file on both Linux and Windows
+
+Key Takeaways:
+
+Jenkins automates the build and testing process, saving hours of manual work
+Maven simplifies dependency management through pom.xml
+Spring Boot's embedded servers make deployment incredibly easy
+One build artifact can run anywhere with JVM - true platform independence!
+The best part? Watching the entire pipeline work seamlessly from code commit to running application. This is the power of DevOps automation! 💪
+
+#DevOps #Jenkins #CI #Maven #SpringBoot #Java #ContinuousIntegration #CloudComputing #LearningInPublic
+
+
+
+---------------------------
+
+Scenario-Based Interview Questions
+1. Scenario: Jenkins build fails after code commit
+
+Check console output for error messages
+Verify GitHub repository connectivity
+Ensure Maven dependencies are available
+Check if unit tests are passing
+Verify Java version compatibility
+2. Scenario: Application works on Linux but fails on Windows
+
+Check file path separators (/ vs )
+Verify environment variables are set correctly
+Ensure same Java version on both systems
+Check for case-sensitive file naming issues
+3. Scenario: Jenkins server runs out of disk space
+
+Clean up old build artifacts and workspaces
+Configure build discard policy to retain only recent builds
+Archive artifacts to external storage
+Increase VM disk size if needed
+4. Scenario: Build takes too long to complete
+
+Enable parallel test execution
+Use incremental builds instead of clean builds
+Optimize Maven dependencies (use local repository)
+Add more build agents for distributed builds
+5. Scenario: Multiple developers commit code simultaneously
+
+Jenkins polls SCM or uses webhooks to detect changes
+Builds are queued and executed sequentially
+Each build tests the latest code version
+Failed builds notify the team immediately
+6. Scenario: Production deployment fails but build succeeded
+
+Build success only means JAR/WAR created successfully
+Deployment requires additional checks (integration tests, smoke tests)
+Implement staging environment before production
+Use deployment pipelines with approval gates
+
+
+--------------------------------------------------------------------------------------------------
+
+Session Summary
+This was a hands-on Jenkins and CI/CD training session focused on integrating Java Spring Boot applications with Maven and Jenkins.
+
+Key Topics Covered:
+1. Jenkins Setup:
+
+Students created Jenkins machines on Google Cloud (E2 Standard 2, 2 CPU, 8GB RAM, Ubuntu 24.04 LTS, 25GB storage)
+Installed Java 17 JDK and Jenkins
+Configured Jenkins with admin credentials
+2. Technology Overview:
+
+Java: High-level, object-oriented, platform-independent programming language that runs on JVM
+Spring Boot: Java framework for building standalone web applications with embedded servers (like Tomcat), auto-configuration, and minimal code
+Maven: Build automation and dependency management tool for Java projects using POM.xml files
+3. Practical Implementation:
+
+Created freestyle Jenkins jobs named "Project1CI"
+Integrated GitHub repository with Jenkins
+Configured Maven build using "mvn package" command
+Troubleshooting: Fixed branch issues (main vs master), installed Maven on servers, resolved Java version dependencies
+4. Platform Independence Demo:
+
+Successfully built JAR file in Linux environment
+Downloaded and ran the same JAR file on Windows machines using "java -jar filename.jar -Dserver.port=8083"
+Tested on Mac systems as well
+Proved Java's platform independence by running the same build across different operating systems
+5. Assignments Given:
+Students received 4 assignments through GitHub Classroom covering Git operations, Java compilation, and Jenkins job execution.
+
+The session emphasized CI (Continuous Integration) with manual deployment, demonstrating the complete workflow from code to deployment.
+
+Based on the meeting transcript, here are the interview questions and answers that were discussed:
+
+1. What is Java?
+
+Java is a high-level, object-oriented, class-based programming language
+It is used to build secure, reliable, and platform-independent applications
+Java programs run on JVM (Java Virtual Machine), not directly on operating system
+It supports multi-threaded programming
+It is robust, reliable, and secure
+When compiled, Java creates a class file that can run on any platform
+Has huge community and lot of libraries
+2. What is Spring Boot?
+
+Spring Boot is a popular Java framework for web-based applications
+It is used to build standalone applications
+It has auto-configuration feature
+It comes with embedded web servers (like Tomcat)
+Developers don't need to integrate any separate web server
+It helps create applications with minimal code using ready-made frameworks
+It is an extension of Spring Framework
+Production-ready code can be created easily
+3. What is Maven?
+
+Maven is a build automation and dependency management tool
+Primarily used for Java-based applications/projects
+It builds the project and downloads all required dependencies automatically
+It manages all versions
+Without Maven, you would need to manually download dependencies which can cause version mismatch
+Maven uses POM.xml (Project Object Model) file for configuration
+4. What is Build?
+
+When you need software or executable file from code, you have to build it
+Build creates artifacts like JAR file or WAR file
+Artifacts are created in the target folder
+5. What is Unit Testing?
+
+Unit testing validates input with expected output
+It checks individual components or functions
+Example: Checking if required functions are available, validating email format (@ symbol, dot, no spaces, no special characters)
+The instructor also emphasized understanding platform independence - Java applications built on Linux can run on Windows and Mac without modification.

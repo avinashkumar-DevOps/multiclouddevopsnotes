@@ -1,0 +1,303 @@
+Day-8 :: Day 4 : Linux :: VI Editor /VIM
+
+usermod -a -G devloper aman
+
+blackrock - 90 days warning 15 days, if user not chnage the password then block the user
+chage aman
+
+add user to /etc/sudoers file to get admin access
+
+%aman ALL=(ALL) ALL
+%aman ALL=(ALL) ALL
+
+Manage Services : systemctl
+
+apt install nginx
+systemctl status nginx
+systemctl stop nginx
+systemctl status nginx
+
+File Management
+
+Networking commands in Linux
+ifconfig
+ping
+netstat
+ss : replacement of netstat
+dig - 
+nslookup
+route
+hostname
+curl or wget
+mtr - Combine ping and the trace route
+whois
+ifpulgstatus
+
+-------------------------------------------------------------
+
+Today's Session Summary
+The session covered essential Linux administration topics:
+
+VI Editor
+Basic operations: Insert mode (press i), command mode (press Esc), save (:w), quit (:q), save and quit (:wq)
+Editing commands: Delete line (dd), delete multiple lines (e.g., 3dd), undo (u)
+Navigation: Show line numbers (:set nu), search (/keyword)
+Use cases: Editing configuration files for Apache, NGINX, Docker, and shell scripts
+User Management
+User operations: Create user (adduser), delete user (userdel), switch user (su), reset password (passwd)
+Group management: Create group (addgroup), add user to group (usermod -aG groupname username)
+Password policies: Configure using chage command - set minimum/maximum password age, expiration warnings, account expiry dates
+Sudo access: Grant root-level privileges by editing /etc/sudoers file or adding users to admin/wheel groups
+System Control (systemctl)
+Service management: Check status, start, stop, and enable services
+Examples: Managing NGINX, Apache (httpd), Jenkins, Tomcat services
+Commands: systemctl status/start/stop/enable [service]
+Networking Commands
+Key commands covered: ifconfig, ping, ss, dig, nslookup, hostname, curl, wget, mtr, ethtool
+DNS concepts: Load balancing with multiple IPs assigned to domains
+Cable connectivity: Check physical connection status with ethtool
+The session emphasized practical, hands-on learning with real interview scenarios and company use cases.
+
+----------------------------------------------------------------------------------------------------------------
+
+Today's Linux Session Notes 🚀
+📝 VI Editor Mastery
+Basic Commands:
+
+i - Insert mode ✏️
+Esc - Command mode 🎮
+:w - Save 💾
+:q - Quit 🚪
+:wq - Save & quit ✅
+dd - Delete line ✂️
+u - Undo ↩️
+:set nu - Show line numbers 🔢
+/keyword - Search 🔍
+Used for: Apache, NGINX, Docker configs & shell scripts
+
+👥 User Management
+User Operations:
+
+adduser - Create new user ➕
+userdel - Remove user ➖
+su - Switch user 🔄
+passwd - Reset password 🔐
+Group Management:
+
+addgroup - Create group 👨‍👩‍👧‍👦
+usermod -aG groupname username - Add user to group
+Password Policies:
+
+Use chage command ⏰
+Set min/max password age
+Configure expiration warnings ⚠️
+Sudo Access:
+
+Edit /etc/sudoers file 👑
+Add users to admin/wheel groups
+
+Relevant files : :📄 
+/etc/passwd - User Information
+/etc/shadow - Encrypted passwords
+/etc/group - group information
+/etc/sudoers - Configuration for sudo
+
+
+⚙️ System Control (systemctl)
+Service Management:
+
+systemctl status - Check service 🔍
+systemctl start - Start service ▶️
+systemctl stop - Stop service ⏹️
+systemctl enable - Auto-start on boot 🔁
+Services: NGINX, Apache, Jenkins, Tomcat
+
+🌐 Networking Commands
+Essential Tools:
+
+ifconfig - Network interfaces 📡
+ping - Test connectivity 🏓
+ss - Socket statistics 📊
+dig / nslookup - DNS lookup 🔎
+hostname - System name 💻
+curl / wget - Download files ⬇️
+mtr - Network diagnostics 🛠️
+ethtool - Cable connectivity check 🔌
+Key Concepts: DNS load balancing, multiple IPs per domain
+
+------------------------------------------------------------------
+ Linux Administration Learning 🐧
+🚀 Day of Deep Diving into Linux Administration!
+
+Today was packed with hands-on learning covering essential Linux skills that every DevOps engineer and sysadmin should master:
+
+✅ VI Editor - Mastered editing configuration files for Apache, NGINX, and Docker with essential commands and shortcuts
+
+✅ User & Group Management - Learned user operations, password policies with chage, and sudo access configuration
+
+✅ System Control (systemctl) - Practiced managing services like NGINX, Apache, Jenkins, and Tomcat
+
+✅ Networking Commands - Explored tools like ifconfig, ping, dig, nslookup, curl, wget, and ethtool for troubleshooting and diagnostics
+
+The session emphasized real-world scenarios and interview preparation, making the concepts immediately applicable in production environments.
+
+Grateful for the practical, hands-on approach that bridges theory with real company use cases! 💡
+
+#Linux #DevOps #SystemAdministration #Learning #TechSkills #CareerGrowth #Networking #CloudComputing  CloudDevOpsHub Community
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+Linux Commands from Today's Session
+VI Editor Commands
+i - Enter insert mode
+Esc - Enter command mode
+:w - Save file
+:q - Quit
+:wq - Save and quit
+dd - Delete line
+3dd - Delete 3 lines
+u - Undo
+:set nu - Show line numbers
+/keyword - Search for keyword
+User Management Commands
+adduser - Create new user
+userdel - Delete user
+su - Switch user
+passwd - Change password
+addgroup - Create group
+usermod -aG groupname username - Add user to group
+chage - Configure password policies
+System Control Commands
+systemctl status [service] - Check service status
+systemctl start [service] - Start service
+systemctl stop [service] - Stop service
+systemctl enable [service] - Enable service at boot
+Networking Commands
+ifconfig - Display network interfaces
+ping - Test connectivity
+ss - Socket statistics
+dig - DNS lookup
+nslookup - Query DNS
+hostname - Display system hostname
+curl - Transfer data from URLs
+wget - Download files
+mtr - Network diagnostic tool
+ethtool - Check cable connectivity
+
+--------------------------------------------------------------------------------------------
+Linux Commands with Examples
+VI Editor Commands
+vi filename.txt - Open file
+i - Start typing in insert mode
+Esc then :wq - Save and exit
+dd - Delete current line
+/error - Search for word "error"
+:set nu - Display line numbers
+User Management Commands
+adduser john - Create user named john
+passwd john - Set password for john
+su - john - Switch to john's account
+addgroup developers - Create developers group
+usermod -aG developers john - Add john to developers group
+userdel john - Remove user john
+chage -M 90 john - Set 90 days max password age for john
+System Control Commands
+systemctl status nginx - Check if NGINX is running
+systemctl start apache2 - Start Apache service
+systemctl stop jenkins - Stop Jenkins
+systemctl enable docker - Auto-start Docker on boot
+Networking Commands
+ping google.com - Test connection to Google
+ifconfig eth0 - Show eth0 interface details
+dig example.com - DNS lookup for example.com
+nslookup amazon.com - Query DNS for amazon.com
+curl https://api.github.com - Fetch data from GitHub API
+wget https://example.com/file.zip - Download file
+ss -tuln - Show listening ports
+mtr google.com - Trace route to Google
+hostname -I - Show system IP address
+
+----------------------------------------------------------------------------
+Linux Administration Interview Questions with Answers
+VI Editor
+Q1: How would you search and replace text in a configuration file using VI editor?
+A: :%s/old_text/new_text/g - Replace all occurrences globally, or :%s/old_text/new_text/gc for confirmation on each replacement.
+
+Q2: You need to delete lines 10-20 in a file. What VI commands would you use?
+A: :10,20d or go to line 10 with :10 then use 11dd to delete 11 lines.
+
+Q3: How do you undo changes and save a file in VI?
+A: Press u to undo changes. To save: :w (save only) or :wq (save and quit).
+
+User & Group Management
+Q4: How would you create a user with a home directory and add them to multiple groups?
+A: adduser john (creates home directory automatically), then usermod -aG developers,admins john to add to multiple groups.
+
+Q5: Explain how to enforce a password expiry policy of 60 days for a user.
+A: chage -M 60 john sets maximum password age to 60 days. Use chage -l john to verify.
+
+Q6: What's the difference between su and su - commands?
+A: su switches user but keeps current environment. su - switches user and loads their full environment (recommended).
+
+Q7: How do you grant sudo access to a user without giving full root privileges?
+A: Edit /etc/sudoers using visudo and add specific commands: john ALL=(ALL) /usr/bin/systemctl, /usr/bin/apt
+
+System Control (systemctl)
+Q8: How would you troubleshoot a service that fails to start?
+A:
+
+systemctl status servicename - Check status and error messages
+journalctl -u servicename -n 50 - View recent logs
+Check configuration files for syntax errors
+Q9: What's the difference between systemctl start and systemctl enable?
+A: start runs the service immediately. enable configures it to start automatically at boot. Use both for immediate start and auto-start.
+
+Q10: How do you check if a service is configured to start automatically on boot?
+A: systemctl is-enabled servicename or systemctl list-unit-files | grep servicename
+
+Networking Commands
+Q11: A server cannot reach the internet. What commands would you use to diagnose the issue?
+A:
+
+ping 8.8.8.8 - Test basic connectivity
+ifconfig or ip a - Check network interface status
+route -n or ip route - Verify default gateway
+cat /etc/resolv.conf - Check DNS configuration
+ping google.com - Test DNS resolution
+Q12: How do you check which process is using port 8080?
+A: ss -tulnp | grep 8080 or netstat -tulnp | grep 8080 or lsof -i :8080
+
+Q13: Explain the difference between dig and nslookup.
+A: Both query DNS. dig provides more detailed output and is preferred for troubleshooting. nslookup is simpler but deprecated on some systems.
+
+Q14: How would you download a file from a URL using command line?
+A: wget https://example.com/file.zip or curl -O https://example.com/file.zip
+
+Q15: What command would you use to check if the network cable is properly connected?
+A: ethtool eth0 - Check link status and speed. Look for "Link detected: yes"
+
+Scenario-Based
+Q16: NGINX service keeps stopping. How would you investigate and resolve this?
+A:
+
+systemctl status nginx - Check current status
+journalctl -u nginx -f - Monitor logs in real-time
+nginx -t - Test configuration syntax
+Check disk space: df -h
+Check memory: free -m
+Review error logs: /var/log/nginx/error.log
+Q17: A user forgot their password. Walk through the steps to reset it.
+A:
+
+sudo passwd username - Set new password as root
+passwd -e username - Force password change on next login (optional)
+Verify: su - username and test login
+Q18: How do you verify DNS resolution is working correctly on a Linux server?
+A:
+
+nslookup google.com - Basic DNS query
+dig google.com - Detailed DNS information
+cat /etc/resolv.conf - Check configured DNS servers
+ping google.com - Verify resolution and connectivity
+
+--------------------------------------------------------------------------------
+

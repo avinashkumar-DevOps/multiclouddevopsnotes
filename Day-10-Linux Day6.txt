@@ -1,0 +1,136 @@
+Day-10-Linux Day6
+
+
+Once we click on “SSH to Connect VM”, the system starts transferring SSH keys to the VM and establishing a connection to the SSH server. After authorization, the connection to the VM is successfully established on port 22.
+
+--------------------------------------------------------------------------------------------
+Steps to Connect to VM via SSH
+
+Click on “SSH to Connect VM”
+This initiates the process of connecting to the virtual machine.
+
+
+SSH keys are transferred to the VM
+The system begins transferring the necessary SSH keys for authentication.
+
+
+Connection to SSH server is established
+The system starts setting up the secure connection.
+
+
+Authorize the connection
+Once you authorize, the connection is completed successfully.
+
+
+VM is connected on Port 22
+The SSH connection to the VM is now active on port 22.
+
+--------------------------------------------------------------------
+
+Summary of Today's Session (January 5, 2026)
+Key Topics Covered:
+Linux Architecture & Fundamentals
+Kernel explanation: mediates between hardware (CPU, memory, disks) and applications
+File hierarchy: /root, /bin, /var (logs), /usr (user files), /etc (configuration), /boot (booting files)
+Basic Linux commands review (pwd, ls, cat, cd, df-h, systemctl, etc.)
+GitHub & Version Control
+GitHub overview: open source code repository
+How to clone repositories using git clone command
+Fork functionality: copying code from one GitHub account to another
+Git Bash/Git SCM software installation and setup
+GitHub account creation for all participants
+User Administration (UAM)
+Adding users with adduser command
+Password management with passwd
+Checking users: id, su, /etc/passwd file
+Group management and permissions (chmod, chown)
+VI Editor
+Command mode vs Insert mode
+Basic operations: press 'i' for insert mode, 'Escape' for command mode
+Save and quit: Escape + :wq
+Delete lines: dd (single line), 5dd (multiple lines)
+Line numbering: :set nu
+Package Managers & Software Installation
+APT (Advanced Packaging Tool) for Ubuntu
+YUM for Red Hat/CentOS
+Brew for Mac, Chocolatey/PowerShell for Windows
+Adding software repositories to source lists when packages aren't available by default
+Docker installation demonstration
+Tools Setup
+MobaXterm installation (SSH client, better than PuTTY)
+Oracle VirtualBox (optional for local VM management)
+GCP account verification and Linux machine creation
+SSH & Remote Access
+SSH (Secure Shell) connects users to machines via port 22
+Public/private key generation with ssh-keygen
+Share public keys only, never private keys
+
+------------------------------------------------------------------------------------------------------
+
+
+Key Topics Covered:
+1. Linux Architecture & Fundamentals
+
+Kernel mediates between hardware and applications
+File hierarchy: /root, /bin, /var, /usr, /etc, /boot
+Basic commands: pwd, ls, cat, cd, df-h, systemctl
+2. GitHub & Version Control
+
+Clone repositories with git clone
+Fork to copy code between accounts
+Git Bash installation and GitHub account setup
+3. User Administration (UAM)
+
+Add users: adduser, manage passwords: passwd
+Check users: id, su, /etc/passwd
+Permissions: chmod, chown
+4. VI Editor
+
+Insert mode: press 'i', Command mode: 'Escape'
+Save & quit: :wq
+Delete: dd, Line numbers: :set nu
+5. Package Managers
+
+APT (Ubuntu), YUM (Red Hat/CentOS)
+Docker installation demo
+6. Tools Setup
+
+MobaXterm for SSH
+Oracle VirtualBox (optional)
+GCP Linux machine creation
+7. SSH & Remote Access
+
+SSH connects via port 22
+Generate keys: ssh-keygen
+Share public keys only
+Key Takeaways:
+Linux fundamentals are essential for system administration
+Version control with GitHub is crucial for collaboration
+SSH provides secure remote access to machines
+VI editor is a powerful tool for file editing in Linux
+
+--------------------------------------------------------------------------
+
+LinkedIn Post
+Excited to Share My Learning Journey! 🚀
+
+Just completed an intensive session on Linux System Administration and DevOps fundamentals. Here's what I covered today:
+
+🔹 Linux Architecture - Deep dive into kernel operations, file hierarchy, and essential commands
+
+🔹 Version Control with GitHub - Mastered cloning, forking, and repository management
+
+🔹 User Administration - Hands-on practice with user management, permissions, and security
+
+🔹 VI Editor - Learned efficient file editing techniques for system administration
+
+🔹 Package Management - Explored APT, YUM, and Docker installation
+
+🔹 SSH & Remote Access - Set up secure connections and key-based authentication
+
+The journey from basics to practical implementation has been incredibly rewarding. Special focus on security best practices and real-world applications.
+
+#Linux #DevOps #SystemAdministration #GitHub #LearningJourney #TechSkills #CloudComputing
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+

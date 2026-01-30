@@ -1,0 +1,49 @@
+Based on the meeting transcript, here is a summary with key notes:
+
+Session Overview:
+This was the second mock interview session for Batch-42 Multi-Cloud with AWS + DevOps + AI Bootcamp, conducted by Vikas (Cloud DevOps Hub) with multiple participants.
+
+Key Points:
+
+Interview Preparation Importance:
+
+Camera setup, professional appearance (wearing shirts), and proper lighting are crucial
+Confidence and clear communication matter significantly
+First impressions count for about 10% of interview success
+Resume Guidelines:
+
+Keep resume updated and use modern templates
+Use camel case for headings
+Don't add false experience or skills you cannot explain
+Be honest about your actual work experience
+Gradually add new skills, don't suddenly change your entire profile
+Technical Interview Insights:
+
+Linux Administration:
+
+Siddharth Dubey demonstrated good Linux admin knowledge (rated 8-9)
+Key topics: user management, disk space management, log cleanup, cron jobs, shell scripting
+Important commands: df, free, netstat, ping
+AWS Services:
+
+Atharv Kulkarni showed AWS backup service knowledge
+Key difference: AWS Backup (for all services) vs Snapshot (volume-specific)
+Route 53 for DNS management
+Career Advice:
+
+For jobless candidates: Get any job first, then transition to desired role
+Don't wait only for Cloud/DevOps roles if unemployed
+Add experience gradually over 6 months to 1 year
+Internal job changes (IJP) are acceptable explanations
+Common Mistakes to Avoid:
+
+Don't use phrases like "nothing but" repeatedly
+Avoid reading answers verbatim
+Don't claim experience you cannot demonstrate
+Attend classes regularly and stay on camera
+Interview Process:
+
+ITIL processes explained (Change management, CAB approval, RCA)
+RSA token authentication discussed
+Multiple ways to create EC2: Console, CLI, API, Terraform, CloudFormation
+

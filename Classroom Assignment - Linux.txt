@@ -1,0 +1,130 @@
+  Classroom : Asssignemnt : Linux CMD Practice Day 2 
+  1  ls
+    2  cd /
+    3  ls
+    4  cd /tmp/
+    5  ls
+    6  touch neelam
+    7  ls
+    8  cp neelam gupta
+    9  ls
+   10  mv neelam asha
+   11  ls
+   12  mkdir asha
+   13  mkdir asha1
+   14  ls
+   15  ls -l
+   16  cd asha1
+   17  ls
+   18  history
+   19  touch 123
+   20  ls
+   21  cat 123
+   22  vi 123
+   23  cat 123
+   24  ls
+   25  more 123
+   26*
+   27  hostname -i
+   28  curl ifconfig.me
+   29  uname
+   30  uname -a
+   31  free -h
+   32  df -h
+   33  top
+   34  htop
+   35  who
+   36  w
+   37  whoami
+   38  history
+   39  man w
+   40  qq
+   41  uptime
+   42  history
+ 
+ 
+ Classroom : Asssignemnt : Linux CMD Practice Day 3 
+ 1  uname -a
+    2  top
+    3  ps
+    4* ps -
+    5  umtime
+    6  uptime
+    7  free
+    8  free -g
+    9  free -m
+   10  free -h
+   11  df
+   12  df -g
+   13  df -m
+   14  df -h
+   15  du
+   16  ls
+   17  ping google.com
+   18  touch ajay
+   19  touch avik.txt
+   20  ls
+   21  locate *.txt
+   22  apt install plocate
+   23  locate *.txt
+   24  history
+   25  vi ajay.sh
+   26  cat ajay
+   27  cat ajay.sh
+   28  ./ajay.sh
+   29  ls -l
+   30  chmod +x ajay.sh
+   31  ls -l
+   32  ./ajay.sh
+   33  ssh-keygen
+   34  cd /root/.ssh/
+   35  ls
+   36  pwd
+   37  cat id_ed25519.pub
+   38  ls
+   39  history
+   40  vi jatin
+   41  head 5 jatin
+   42  head -5 jatin
+   43  tail -5 jatin
+   44  history
+ 
+ Classroom : Asssignemnt : Linux CMD Practice Day 4
+
+    1  ls
+    2*
+    3  vi naveen
+    4  su aman
+    5  adduser aman
+    6  su aman
+    7  passwd aman
+    8  userdel aman
+    9  su aman
+   10  addgroup devops
+   11  adduser dinesh
+   12  getent group
+   13  usermod -a -G devops dinesh
+   14  getent group
+   15  chage dinesh
+   16  cat /etc/passwd
+   17  cat etc/shadow
+   18  cat /etc/shadow
+   19  history
+   20  cat  /etc/sudoers
+   21  vi  /etc/sudoers
+   22  apt install nginx
+   23  systemctl status nginx
+   24  systemctl stop nginx
+   25  systemctl status nginx
+   26  ifconfig
+   27  apt install net-tools
+   28  ss
+   29  dig google.com
+   30  mtr
+   31  ifplugstatus
+   32  apt install ifplugd
+   33  ifplugstatus
+   34  history
+   
+    Classroom : Asssignemnt : Linux CMD Practice Day 5
+	

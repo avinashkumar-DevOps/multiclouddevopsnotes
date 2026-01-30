@@ -1,0 +1,166 @@
+Day13- Day-4 AWS S3 01-09-2026
+----------------------------------
+
+Simple Storage Service
+
+s3://elearningedutechs3bucket 
+
+
+Why S3 bucket name cannot be changed? 
+
+S3 bucket names are globally unique
+The bucket name is part of the URL and DNS
+Renaming would break existing links, apps, and integrations
+
+Can we migratre bucket from one region to another reason
+
+you cannot change the data center region of an existing Amazon S3 bucket after it has been created
+
+
+
+-----------------------------------------------------------------------------------------------------------------------
+Summary of Today's Session (Day 4 - AWS S3)
+Key Topics Covered:
+Job Opportunities Discussion
+Multiple job openings shared for various locations (Delhi, Bangalore, Hyderabad, Pune)
+Walk-in interviews discussed for bulk hiring opportunities
+Batch 41 and 42 students receiving job offers (including offers from TCS and Accenture)
+Emphasis on actively applying and attending interviews
+------------------------------------------------------
+
+AWS S3 Fundamentals
+Definition: S3 (Simple Storage Service) is AWS's scalable, object-based storage service
+Key Features:
+Virtually unlimited storage capacity
+99.999999999% (11 nines) durability
+99.99% availability
+Cost-effective storage solution
+Accessible from anywhere with proper permissions
+
+
+S3 Bucket Concepts
+Bucket names must be globally unique (used in DNS/URL)
+Maximum 100 buckets per AWS account
+Bucket names and regions cannot be changed after creation
+Data migration possible between buckets, but not bucket movement
+Maximum single file size: 5TB
+Cannot delete buckets with 100k+ objects from UI (CLI required)
+
+
+Storage Classes
+S3 Standard: Hot/active data, frequently accessed, stored in 3+ availability zones
+S3 Intelligent-Tiering: Automatically moves data based on access patterns
+S3 One Zone-IA: Infrequent access, single availability zone, lower cost
+S3 Glacier: Cold storage for archival data with retrieval fees
+S3 Glacier Deep Archive: Very cold storage, lowest cost, longer retrieval times
+Practical Exercise: Static Website Hosting
+Students created a static resume website using S3 by:
+
+Creating a bucket with their name
+Enabling static website hosting
+Uploading HTML files and folders
+Configuring public access settings (Block Public Access, ACL, object permissions)
+Customizing index.html with personal information
+
+
+----------------------------------------------------------------------------------------------------------------------
+
+
+AWS S3 Interview Questions & Answers
+1. What is AWS S3?
+S3 (Simple Storage Service) is a scalable, object-based storage service offering virtually unlimited storage with 99.999999999% durability and 99.99% availability.
+
+2. What is the maximum file size in S3?
+5TB per single object/file.
+
+3. Are S3 bucket names globally unique?
+Yes, bucket names must be globally unique across all AWS accounts as they're used in URLs/DNS.
+
+4. How many buckets can you create per account?
+100 buckets per AWS account by default.
+
+5. What are the main S3 storage classes?
+
+S3 Standard: Frequently accessed data
+S3 Intelligent-Tiering: Auto-moves data based on access patterns
+S3 One Zone-IA: Infrequent access, single AZ
+S3 Glacier: Archive storage
+S3 Glacier Deep Archive: Lowest cost, longest retrieval time
+6. Can you change bucket name or region after creation?
+No, both are immutable after bucket creation.
+
+7. How is S3 data protected?
+Data is automatically replicated across 3+ availability zones (except One Zone-IA).
+
+8. What is S3 used for?
+Static website hosting, backups, data archiving, application data storage, and content distribution.
+
+9. How do you make S3 objects publicly accessible?
+Disable Block Public Access, enable ACL, and set object permissions to public-read.
+
+10. What happens if a bucket has 100k+ objects?
+Cannot delete from UI; must use AWS CLI for deletion.
+
+------------------------------------------------------------------------------------
+
+LinkedIn Post
+🚀 Day 4 of My AWS Learning Journey - Mastering S3!
+
+Today I dove deep into AWS S3 (Simple Storage Service) and built my first static website hosted entirely on the cloud!
+
+Key Takeaways:
+
+Learned about S3's incredible 99.999999999% durability
+Explored different storage classes for cost optimization
+Hands-on experience with static website hosting
+Understanding bucket policies and public access configurations
+Exciting News: Our batch is already seeing placements with companies like TCS and Accenture! The job market is active with multiple opportunities across Delhi, Bangalore, Hyderabad, and Pune.
+
+What's Next: Continuing to build practical skills and preparing for cloud engineering roles.
+
+💡 For anyone starting their cloud journey - consistency is key! Every day brings new learning and opportunities.
+
+#AWS #CloudComputing #S3 #LearningJourney #DevOps #CloudEngineer #TechCareer
+
+
+------------------------------------------------------------
+
+
+1. *S3 Basics:*
+   - S3 is a storage service for storing objects (files, videos, documents, logs)
+   - Bucket names must be globally unique because they become part of the URL/DNS
+   - Maximum 100 buckets can be created per AWS account
+   - Bucket names and regions cannot be changed after creation
+   - Maximum single file size is 5TB, but storage capacity is virtually unlimited
+
+2. *Storage Classes:*
+   - S3 Standard: For frequently accessed, active data (hot data) - available in 3+ availability zones
+   - S3 Infrequent Access: For less frequently accessed data with cost savings
+   - S3 Intelligent Tiering: Automatically moves data between tiers based on access patterns
+   - S3 Glacier: For archive data (cold data) with retrieval fees
+   - S3 One Zone: Data stored in single availability zone for cost optimization
+
+3. *Practical Exercise - Static Website Hosting:*
+   Students created their online resume/portfolio by:
+   - Creating an S3 bucket with their name
+   - Enabling static website hosting
+   - Uploading HTML files and assets
+   - Configuring public access permissions (3 security settings)
+   - Making objects publicly accessible using ACL
+   - Customizing the resume with their own name and details
+
+*Key Interview Points Covered:*
+- Durability: 99.999999999% (11 nines)
+- Availability: 99.99%
+- Cannot delete buckets with 100,000+ objects from UI (must use CLI)
+- Data can be migrated between buckets but
+
+------------------------------------------------------------------
+
+S3 Standard storage class
+S3 Standard-IA storage class
+S3 Intelligent-Tiering storage class
+S3 One Zone-IA storage class
+S3 Glacier Instant Retrieval storage class
+S3 Glacier Flexible Retrieval storage class
+S3 Glacier Deep Archive storage class

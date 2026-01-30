@@ -1,0 +1,203 @@
+6th-Jan-2026 :: Day10--Day-1-AWS
+First Service : SQS in 2004
+EC2 - launched in 2006
+ECC -- Elastic Compute on Cloud 
+
+--> Elasticity - Flexible, easy to increase or decrease 
+
+--> Scaling : 
+
+Horizontal Scaling 
+  -- Adding or removing Server/instances of application
+  -- implies distributed systems
+  -- common for web application/modern application.
+  
+Load Balancer in AWS
+   -- Application Load Balancer
+   -- Network Load Balancer
+   -- Classic Load Balancer
+   -- Gateway Load Balancer
+
+
+Vertical Scaling -- Increasing/decresing resoucrces of existing servers like disk, CPU, Memory
+
+AutoScaling of the servers.
+
+
+--> High Availability
+     -- 
+	 
+	 
+	 
+-----------------------------------------------------------------
+Today's Session Summary - AWS Fundamentals & EC2
+Key Topics Covered:
+AWS Platform Overview:
+
+AWS launched between 2002-2006
+First service: SQS (Simple Queue Service) in 2004
+EC2 launched in 2006, revolutionizing cloud computing
+VPC (Virtual Private Cloud) came in 2009 for security concerns
+AWS has 200+ services, but focus on top 20 essential ones
+33% market share in cloud computing
+Global Infrastructure:
+
+38 regions (countries), 700+ CloudFront edge locations
+Choose data centers based on latency testing over 24 hours
+For high availability, use multiple regions (e.g., Mumbai + Singapore)
+Edge locations provide faster delivery through caching
+Core Concepts:
+
+Elasticity: Resources can increase/decrease automatically (E in service names indicates elastic capability)
+
+Scaling Types:
+
+Vertical Scaling: Increase size of existing machine (e.g., 2GB to 16GB RAM) - best for databases
+Horizontal Scaling: Add more similar machines - best for web servers
+Auto-Scaling: Automatically adjusts resources based on traffic (e.g., Flipkart Big Billion Sale)
+
+High Availability: Deploy applications across multiple data centers to ensure 24/7 uptime
+
+Load Balancers: 4 types in AWS - ALB (Application), NLB (Network), CLB (Classic), GLB (Gateway)
+
+Practical Session:
+
+Created first EC2 instance in Mumbai region
+Learned to connect via SSH
+Created custom AMI (Amazon Machine Image) from running instance
+Instance termination shows for 15 minutes before complete removal
+Important Services to Master: EC2, VPC, S3, RDS, Route 53, SNS, SQS, DynamoDB, CloudWatch, IAM, Lambda
+
+------------------------------------------------------------------------------------------------------------------------
+
+
+AWS Interview Questions - Based on Today's Session
+1. What is AWS and when was it launched?
+
+Amazon Web Services, launched between 2002-2006
+First service: SQS (2004), EC2 (2006), VPC (2009)
+Currently has 200+ services with 33% cloud market share
+2. Explain AWS Global Infrastructure
+
+38 regions worldwide with 700+ CloudFront edge locations
+Choose regions based on latency testing
+Use multiple regions for high availability
+3. What is Elasticity in AWS?
+
+Elasticity refers to the ability of the cloud infrastructure to automatically scale resources up or down based on demand. This means you can increase or decrease compute, storage, or other resources dynamically without manual intervention.
+
+Ability to automatically increase/decrease resources based on demand
+Services with 'E' in name typically have elastic capabilities
+4. Difference between Vertical and Horizontal Scaling?
+
+Vertical: Increase size of existing machine (RAM, CPU) - best for databases
+Horizontal: Add more similar machines - best for web servers
+
+Vertical Scaling (Scale Up)
+
+-- Increase the capacity of a single server (e.g., add more CPU, RAM, or storage).
+-- Limited by the maximum capacity of the hardware.
+-- Easier to implement but can become expensive and has a single point of failure.
+
+Horizontal Scaling (Scale Out)
+
+-- Add more servers to distribute the load.
+-- Improves fault tolerance and scalability.
+-- Common in cloud environments using load balancers and distributed systems.
+
+5. What is Auto-Scaling?
+
+Automatically adjusts resources based on traffic patterns
+Example: Handling sudden traffic spikes during sales events
+6. What is High Availability?
+
+Deploying applications across multiple data centers
+Ensures 24/7 uptime even if one data center fails
+7. Types of Load Balancers in AWS?
+
+ALB (Application Load Balancer)
+NLB (Network Load Balancer)
+CLB (Classic Load Balancer)
+GLB (Gateway Load Balancer)
+8. What is an AMI?
+
+Amazon Machine Image - template for creating EC2 instances
+Can create custom AMIs from running instances
+9. Name 10 essential AWS services
+EC2, VPC, S3, RDS, Route 53, SNS, SQS, DynamoDB, CloudWatch, IAM, Lambda
+
+✅ 1. Amazon EC2 (Elastic Compute Cloud)
+Provides scalable virtual servers for compute power.
+Used for hosting applications, websites, and workloads.
+
+✅ 2. Amazon S3 (Simple Storage Service)
+
+Object storage for any amount of data.
+Highly durable and cost-effective.
+
+✅ 3. Amazon RDS (Relational Database Service)
+
+Managed relational databases (MySQL, PostgreSQL, Oracle, etc.).
+Handles backups, patching, and scaling.
+
+✅ 4. AWS Lambda
+
+Serverless compute service.
+Runs code without provisioning servers.
+
+✅ 5. Amazon VPC (Virtual Private Cloud)
+
+Isolated network environment for your resources.
+Allows custom IP ranges, subnets, and security.
+
+✅ 6. AWS IAM (Identity and Access Management)
+
+Controls access to AWS resources.
+Provides fine-grained permissions and roles.
+
+✅ 7. Amazon CloudFront
+
+Content Delivery Network (CDN).
+Speeds up delivery of content globally.
+
+✅ 8. Amazon Route 53
+
+Scalable DNS and domain registration service.
+Supports routing policies and health checks.
+
+✅ 9. AWS Auto Scaling
+
+Automatically adjusts EC2 instances based on demand.
+Ensures performance and cost optimization.
+
+✅ 10. Amazon CloudWatch
+
+Monitoring and observability service.
+Tracks metrics, logs, and sets alarms.
+
+---------------------------------------------------------------------------------------------------------------------------------------
+
+
+LinkedIn Post - AWS Learning Journey
+Just completed an intensive AWS Fundamentals session! 🚀
+
+Key takeaways from today:
+
+✅ Explored AWS's evolution from SQS (2004) to 200+ services today
+✅ Hands-on with EC2 instances and custom AMI creation
+✅ Mastered core concepts: Elasticity, Auto-Scaling, and High Availability
+✅ Understanding the difference between Vertical vs Horizontal Scaling
+✅ Learned about AWS's global infrastructure with 38 regions and 700+ edge locations
+
+The practical session was incredibly valuable - from launching my first EC2 instance to understanding load balancers and their types (ALB, NLB, CLB, GLB).
+
+Focusing on the top 20 essential AWS services including EC2, VPC, S3, RDS, Lambda, and more.
+
+Excited to continue this cloud computing journey! 💡
+
+#AWS #CloudComputing #Learning #DevOps #EC2 #TechSkills #ProfessionalDevelopment
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+ 

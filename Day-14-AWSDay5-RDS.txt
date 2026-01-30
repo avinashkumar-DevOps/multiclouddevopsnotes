@@ -1,0 +1,135 @@
+Day14- Day-5 AWS RDS  01-12-2026
+Summary
+Key Database Types Covered:
+1. Relational Databases (RDS)
+
+Store data in rows, columns, and tables with relationships
+Use SQL (Structured Query Language) for queries
+Examples: MySQL, Oracle, PostgreSQL
+2. Non-Relational Databases (NoSQL)
+
+Key-value pairs, no connections between data
+Examples: MongoDB, Oracle NoSQL
+3. Time Series Databases
+
+Data updates every second with new graphs
+Example: Stock market prices
+Database Terminology:
+Relation = Table
+Attribute = Column
+Tuple = Row
+Key Databases Discussed:
+MySQL:
+
+Open source, free relational database
+Used by startups and mid-level companies
+Compatible with Node.js, PHP, Java, C++, Ruby
+Oracle:
+
+Enterprise-level, paid database with professional support
+Most expensive option
+Used for critical data (banking, healthcare, finance, insurance)
+Highly secure
+Supports both relational and NoSQL
+Cassandra:
+
+Open source NoSQL database
+Masterless architecture (no single point of failure)
+Best for IoT devices and sensor data
+Handles different data formats simultaneously
+High availability, zero downtime
+Wide column storage
+Supports both SQL and NoSQL queries
+Use cases: IoT logs, user activity tracking, e-commerce inventory
+Storage vs Database:
+S3: For files, videos, backups, archives
+RDS: For structured data in tables
+EBS: For OS and faster database access
+
+------------------------------------------------------------------------------------------------------
+Questions & Answers
+1. What is the difference between relational and non-relational databases?
+
+Relational databases store data in tables with rows and columns, use SQL, and have relationships between tables (e.g., MySQL, PostgreSQL). Non-relational databases use key-value pairs without connections between data (e.g., MongoDB, Cassandra).
+2. Why would a company choose Oracle over MySQL?
+
+Oracle is enterprise-level with professional support, highly secure, and used for critical data in banking, healthcare, and finance. MySQL is open source and free, better suited for startups and mid-level companies.
+3. What is a time series database and give an example use case?
+
+A time series database stores data that updates continuously over time, creating new data points every second. Example: stock market prices that change constantly.
+4. Explain Cassandra's masterless architecture and its benefits.
+
+Cassandra has no single point of failure - all nodes are equal. This provides high availability, zero downtime, and continuous operation even if some nodes fail.
+5. When would you use S3 vs RDS vs EBS?
+
+S3 for storing files, videos, backups, and archives. RDS for structured data in tables. EBS for operating systems and faster database access.
+6. What are the three main database terminologies and their meanings?
+
+Relation = Table, Attribute = Column, Tuple = Row
+7. What makes Cassandra suitable for IoT applications?
+
+It handles different data formats simultaneously, has wide column storage, supports high availability, and can manage massive amounts of sensor data with zero downtime.
+
+
+
+
+-------------------------------------
+
+MySQL
+1.	Open-source relational database management system (RDBMS).
+2.	Uses Structured Query Language (SQL) for data operations.
+3.	Widely used in web applications and LAMP stack.
+4.	Supports ACID transactions and indexing.
+5.	Known for simplicity, speed, and reliability.
+________________________________________
+Oracle
+1.	Enterprise-grade relational database developed by Oracle Corporation.
+2.	Highly scalable and secure, suitable for large applications.
+3.	Supports advanced features like PL/SQL, RAC, and Data Guard.
+4.	Strong support for transactions, backup, and recovery.
+5.	Commonly used in banking, telecom, and ERP systems.
+________________________________________
+MongoDB
+1.	NoSQL, document-oriented database.
+2.	Stores data in JSON-like BSON format.
+3.	Schema-less design allows flexible data models.
+4.	High performance for big data and real-time applications.
+5.	Supports horizontal scaling using sharding.
+________________________________________
+Cassandra
+1.	NoSQL, wide-column distributed database.
+2.	Designed for high availability with no single point of failure.
+3.	Handles large volumes of data across multiple nodes.
+4.	Offers linear scalability and fault tolerance.
+5.	Commonly used for real-time analytics and IoT applications.
+
+
+--------------------------
+
+MySQL
+1.	Relational Database: Uses structured tables with rows and columns, based on SQL.
+2.	Open Source: Free to use, widely adopted for web applications.
+3.	ACID Compliance: Ensures reliable transactions and data integrity.
+4.	Cross-Platform: Runs on multiple operating systems (Windows, Linux, macOS).
+5.	Replication & Clustering: Supports master-slave replication for scalability.
+________________________________________
+Oracle
+1.	Enterprise-Grade RDBMS: Known for high performance and reliability.
+2.	Advanced Features: Includes PL/SQL, partitioning, and strong security.
+3.	Highly Scalable: Suitable for large-scale enterprise applications.
+4.	Commercial License: Requires paid licensing, with robust support.
+5.	Cloud Integration: Offers Oracle Cloud Database services.
+________________________________________
+MongoDB
+1.	NoSQL Database: Stores data in flexible JSON-like documents.
+2.	Schema-Less: Allows dynamic and unstructured data storage.
+3.	Horizontal Scalability: Uses sharding for large-scale deployments.
+4.	High Performance: Optimized for read/write operations.
+5.	Rich Query Language: Supports aggregation and indexing.
+________________________________________
+Cassandra
+1.	Distributed NoSQL Database: Designed for high availability and scalability.
+2.	Column-Oriented: Stores data in column families rather than rows.
+3.	Fault-Tolerant: No single point of failure; supports replication across nodes.
+4.	Eventual Consistency: Prioritizes availability over strict consistency.
+5.	Best for Big Data: Handles massive amounts of data across multiple servers.

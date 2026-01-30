@@ -1,0 +1,27 @@
+#! bin/bash
+hostname
+uname -a
+ps
+uptime
+free
+
+
+✅ Shell Scripting :
+Execute multiple linux command in single file with 
+
+
+✅ Purpose of #! /bin/bash
+
+It tells the operating system which interpreter to use to execute the script.
+In this case, /bin/bash specifies the Bash shell as the interpreter.
+When you run a script file directly (e.g., ./myscript.sh), the system looks at the first line. If it starts with #!, it uses the specified program to interpret the script.
+
+✅ Why is it important?
+
+Without the shebang, the script will run using the default shell (often /bin/sh), which might behave differently from Bash.
+It ensures consistency across environments.
+
+✅ Common Variants
+
+#!/bin/bash → Use Bash explicitly.
+#!/usr/bin/env bash → More portable; finds Bash in the user's PATH.

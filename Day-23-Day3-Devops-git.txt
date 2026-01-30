@@ -1,0 +1,226 @@
+89362359786
+Day-23-Day-3:: Devops : Git & Github
+
+
+---------------------------------------------------------
+
+…or create a new repository on the command line
+
+echo "# DevopsRepo" >> README.md
+git init
+git add *
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/avinashkumar-DevOps/DevopsRepo.git
+git push -u origin main
+
+…or push an existing repository from the command line
+
+git remote add origin https://github.com/avinashkumar-DevOps/DevopsRepo.git
+git branch -M main
+git push -u origin main
+
+
+
+--------------------------------------------------------
+
+
+
+curl -fsSL https://pkg.jenkins.io/debian/jenkins.io-2023.key | sudo tee \
+  /usr/share/keyrings/jenkins-keyring.asc > /dev/null
+  
+  
+  
+  ---------------------------------
+  
+  Today's Session Summary (Day 3 - DevOps)
+Main Topics Covered:
+
+Git & GitHub Concepts
+Branch Types: Difference between main and master branches (naming convention change by Microsoft)
+Advanced Git Operations:
+Rebase: Adding new commits directly to main branch
+Fast-forward merge: Merging when branch is already ahead
+Squash merge: Combining multiple commits before merging
+GitHub Features:
+Issues (ticket management like JIRA)
+Pull Requests (PR workflow with reviewers and approvals)
+Wiki (documentation pages similar to Confluence)
+Security and Insights tabs
+Real-world Example: Analyzed Kubernetes repository to understand PR workflows and CI automation
+Continuous Integration (CI) Introduction
+Definition: Automated process where code building, compilation, integration, and testing happen automatically when developers push code
+Benefits: Improved quality, increased productivity, reduced risk through automated testing
+CI vs Agile: CI includes automated testing, while Agile typically doesn't
+Jenkins Overview
+What is Jenkins: Open-source CI/CD tool with 2,000+ community plugins
+Why Jenkins: Most popular (70-80% adoption), free, supports all platforms, extensive plugin ecosystem
+Plugin Integration: Can integrate with GitHub, Kubernetes, SonarQube, Docker, Ansible, and many more tools
+Practical: Jenkins Installation on Ubuntu (Google Cloud)
+Steps performed:
+
+Created Ubuntu 24.04 LTS VM (25GB storage)
+Installed Java JDK 25
+Added Jenkins repository and key
+Installed Jenkins via apt
+Configured firewall (port 8080)
+Accessed Jenkins UI and completed initial setup with default plugins (~130-140 plugins installed)
+Key Commands Used:
+
+sudo apt update - Update packages
+apt install openjdk-25-jre-headless - Install Java
+apt install jenkins - Install Jenkins
+systemctl status jenkins - Check Jenkins status
+Important Notes:
+
+Default Jenkins port: 8080
+Initial admin password location: /var/lib/jenkins/secrets/initialAdminPassword
+Recommended credentials for learning: username=admin, password=admin
+
+
+
+----------------------------------------
+
+Scenario-Based Q&A - DevOps Session
+1. Scenario: Multiple developers working on same repository
+
+Q: How would you handle a situation where 5 developers are pushing code simultaneously?
+A: Use feature branches for each developer, implement Pull Request workflow with code reviews, use CI pipeline to automatically test each PR before merging to main branch.
+2. Scenario: Messy commit history
+
+Q: Your feature branch has 20 small commits. How do you clean this up before merging?
+A: Use squash merge to combine all commits into one meaningful commit, keeping the main branch history clean.
+3. Scenario: Jenkins build fails after code push
+
+Q: Developer pushed code and Jenkins build failed. What's the workflow?
+A: Check Jenkins console output for errors, fix the code locally, test it, push again. CI automatically triggers new build. This prevents broken code from reaching production.
+4. Scenario: Need to track bugs and features
+
+Q: Team needs a system to manage tasks without buying JIRA. What GitHub feature helps?
+A: Use GitHub Issues to create tickets, assign to team members, label them (bug/feature), and link them to Pull Requests.
+5. Scenario: Production hotfix needed urgently
+
+Q: Critical bug in production. How do you handle it with Git?
+A: Create hotfix branch from main, fix the issue, use fast-forward merge to quickly deploy, then merge back to development branches.
+6. Scenario: Jenkins server crashed
+
+Q: How do you recover Jenkins configuration?
+A: Jenkins stores all config in /var/lib/jenkins/ directory. Regular backups of this folder allow quick recovery. Can also use Configuration as Code plugin.
+Need clarification on any scenario?
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+LinkedIn Post - DevOps Learning Journey
+Option 1: Technical Focus
+
+🚀 Day 3 of DevOps Learning - Deep Dive into CI/CD with Jenkins!
+
+Today's highlights:
+✅ Mastered advanced Git operations (rebase, squash merge, fast-forward)
+✅ Explored GitHub's powerful features - Issues, PRs, and Wiki
+✅ Understood Continuous Integration and its impact on software quality
+✅ Successfully set up Jenkins on Ubuntu and installed 130+ plugins
+
+Key takeaway: CI/CD isn't just automation - it's about building quality into every code push!
+
+#DevOps #Jenkins #CICD #GitHubWorkflow #ContinuousIntegration #LearningInPublic
+
+Option 2: Journey-Focused
+
+💡 From Git Basics to Jenkins Mastery - My DevOps Journey Continues!
+
+Spent today understanding how top companies like Kubernetes manage thousands of contributions through automated CI pipelines. Then got hands-on by setting up my own Jenkins server!
+
+The "aha moment": Realizing that 70-80% of companies use Jenkins because it seamlessly integrates with every tool in the DevOps ecosystem.
+
+Excited to build my first CI pipeline next! 🔥
+
+#DevOps #CloudComputing #TechLearning #Jenkins #CareerGrowth
+
+Option 3: Problem-Solution
+
+🎯 How do companies handle 100+ daily code commits without breaking production?
+
+Answer: Continuous Integration with Jenkins!
+
+Today I learned:
+• Automated testing catches bugs before they reach users
+• Pull Request workflows ensure code quality
+• Jenkins plugins integrate with 2000+ tools
+
+Built my first Jenkins server and ready to automate everything!
+
+#DevOps #Automation #SoftwareEngineering #Jenkins
+
+
+
+
+------------------------------------------------------------------------------------------------------------
+
+
+Q&A - Today's DevOps Session
+1. What is the main purpose of Jenkins?
+Jenkins is a CI/CD automation tool that automatically builds, tests, and deploys code whenever developers push changes, ensuring code quality and faster delivery.
+
+2. Why do 70-80% of companies use Jenkins?
+Jenkins integrates with 2000+ tools, supports all programming languages, is open-source and free, and has 130+ plugins for customization.
+
+3. What's the difference between merge and rebase?
+Merge combines branches keeping all commit history. Rebase rewrites history by placing your commits on top of the target branch, creating a cleaner linear history.
+
+4. What is a Pull Request workflow?
+Developer creates feature branch → pushes code → opens PR → team reviews code → CI runs automated tests → if approved, merge to main branch.
+
+5. How does CI prevent bugs in production?
+CI automatically runs tests on every code push. If tests fail, the code doesn't get merged, catching bugs before they reach production.
+
+6. What are the key Git operations covered today?
+Fast-forward merge, squash merge, rebase, branch management, and handling merge conflicts.
+
+7. Where is Jenkins configuration stored?
+All Jenkins configuration is stored in /var/lib/jenkins/ directory on Ubuntu.
+
+8. What GitHub features help with project management?
+Issues (for tracking bugs/features), Pull Requests (for code review), Wiki (for documentation), and Projects (for task boards).
+
+Need more details on any topic?
+
+
+------------------------------------------------------------------------------------------------------------
+
+Git & GitHub
+Q: What is the difference between main branch and master branch?
+A: Technically, there is no difference. It's just a naming convention. Newer GitHub repositories use "main" while older projects (2-3 years old) use "master". Microsoft changed the name to "main" after purchasing GitHub.
+
+Q: What is rebase in Git?
+A: Rebase is when you add new commits from a feature branch one by one into the main branch, integrating them directly into the main branch's history.
+
+Q: What is squash merge?
+A: Squash merge combines all commits in a feature branch into a single commit before merging it into the main branch.
+
+Continuous Integration (CI)
+Q: What is Continuous Integration?
+A: CI is a process where developers push code to a centralized location (like GitHub), and automatically building, compilation, and testing (including unit test cases) happen. Feedback is sent to developers automatically.
+
+Q: What is the difference between Agile and CI?
+A: In Agile, coding, building, and integration happen, but automated testing does not. CI includes automatic testing with test cases, which is the key difference.
+
+Q: Why is Jenkins popular?
+A: Jenkins is popular because it's open source (free), has 2,000+ community-developed plugins for integrations, is fast and reliable, and works on all operating systems with the same UI.
+
+Jenkins
+Q: What is Jenkins?
+A: Jenkins is a continuous integration server/tool that manages planning, coding, building, testing, deployment, operation, and monitoring activities through integrations.
+
+Q: What is the default port for Jenkins?
+A: Port 8080
+
+Q: How does Jenkins integrate with other tools?
+A: Through plugins. Over 2,000 community-developed plugins are available for integrating Jenkins with various tools like GitHub, Kubernetes, Ansible, SonarQube, Docker, etc.
+
+
+
+------------------------------------------------------------------------------------------------------------
