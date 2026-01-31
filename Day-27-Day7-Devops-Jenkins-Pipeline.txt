@@ -183,3 +183,31 @@ Avinash Kumar asked about test/production environments. Vikas said create additi
 Upcoming Topics:
 
 Anurag asked about Docker/Kubernetes integration with Jenkins master-slave setup, which Vikas confirmed will be covered next Tuesday.
+
+
+------------------------------------------------------------------------------------------------
+
+pipeline {
+    agent { 
+        label 'Dev' 
+          }
+
+    stages {
+        stage('Cloning Code from git') {
+        steps {
+               git branch: 'main', url: 'https://github.com/avinashkumar-DevOps/linuxrepo'
+              }
+            }
+            stage ('Compile java code'){
+                steps {
+                    bat 'javac Welcome.java'
+                }
+            }
+                stage ('Deploye App'){
+                steps {
+                    bat 'java Welcome'
+                      }
+                     }
+        }
+    }
+
